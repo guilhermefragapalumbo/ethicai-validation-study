@@ -1,5 +1,7 @@
 # Can an LLM Judge AI Ethics Compliance? An Empirical Validation Against Human Expert Assessment
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25195409.svg)](https://doi.org/10.5281/zenodo.25195409)
+
 Guilherme Palumbo¹ ([ORCID](https://orcid.org/0000-0001-6633-3033)), Davide Carneiro² ([ORCID](https://orcid.org/0000-0002-6650-0388)), Victor Alves³ ([ORCID](https://orcid.org/0000-0003-1819-7051))
 
 ¹ CIICESI, ESTG, Instituto Politécnico do Porto, Felgueiras, Portugal
@@ -16,7 +18,9 @@ The methodology and the task/check catalogue are described in the companion repo
 
 ## How to cite
 
-Please cite the article and this dataset. Machine-readable metadata is in [`CITATION.cff`](CITATION.cff); GitHub shows it under *Cite this repository*. Each GitHub release is archived on Zenodo with a DOI; see the Zenodo badge and record linked from the repository's releases.
+Please cite the article and this dataset. Machine-readable metadata is in [`CITATION.cff`](CITATION.cff); GitHub shows it under *Cite this repository*. The dataset is archived on Zenodo: [10.5281/zenodo.25195409](https://doi.org/10.5281/zenodo.25195409) (all versions; v1.0.0: [10.5281/zenodo.25195410](https://doi.org/10.5281/zenodo.25195410)).
+
+> Palumbo, G., Carneiro, D., & Alves, V. (2026). *Can an LLM Judge AI Ethics Compliance? An Empirical Validation Against Human Expert Assessment: data and reproducibility package* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25195409
 
 ## Study design in short
 

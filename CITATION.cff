@@ -28,6 +28,14 @@ contact:
   - family-names: Palumbo
     given-names: Guilherme
     email: gfp@estg.ipp.pt
+doi: 10.5281/zenodo.25195409
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25195409
+    description: All versions (concept DOI)
+  - type: doi
+    value: 10.5281/zenodo.25195410
+    description: Version 1.0.0
 version: 1.0.0
 date-released: 2026-12-14
 license:
