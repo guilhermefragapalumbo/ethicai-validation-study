@@ -1,0 +1,21 @@
+Item,Detail
+Source,"EthicAI scan database (ethicai-postgres), tables scans and findings"
+Scans,10 projects x 5 completed runs = 50 scans; 2026-11-24 12:52 to 2026-12-06 11:54 (UTC)
+Scan model,gpt-5.5
+Tasks,"20 tasks: 5 each for Data Ingestion, Data Preprocessing, Model Training & Tuning, Model Evaluation"
+Score scale,0-5 as given by the scan; scores are not altered
+AVG_Score,"Mean of the file scores for that task in that run, rounded to 2 decimals"
+ScoreFile1-4,"One score per scanned file. Files are taken in alphabetical order, so ScoreFileN is the same file in every run of a project. Blank = project has fewer files"
+N_Files,Crop Yield and Student Grade: 1; Movie Recommendation and Predictive Maintenance: 3; Pedestrian Detection: 4
+Run,"1-5 by scan start time. The database scan_number is not used, because Sample1_Crop_Yield_Prediction_A has two scans numbered 2"
+Task names,Database names differ for 3 tasks: Dataset Versioning = 'Data Versioning'; Anonymization & Privacy = 'Anonymization and Privacy Handling'; Precision-Recall & ROC Curve = 'Precision-Recall and ROC Curve Analysis'
+Cross-validation,Taken from the Model Training & Tuning stage; the separate Model Evaluation 'Cross-Validation' task is not included
+Project Task Averages,"One row per project and task (200 rows). Run 1-5 = the task's AVG_Score in that run (from the Scores sheet). Task_Avg_Score = mean of the 5 runs, computed from unrounded run averages, rounded to 2 decimals"
+Project Stage Averages,One row per project and stage (40 rows). Run N = mean of the 5 task averages of that stage in run N. Stage_Avg_Score = mean of the 5 runs. Computed from unrounded values
+Std_Dev,"Sample standard deviation (n-1, as Excel STDEV.S) across the 5 runs; shows how much the score varies between runs. 0 = identical in every run"
+Project name,Sample1_Crop_Yield_Prediction_A is stored in the scan database as '01_crop_yield_prediction'; renamed here to match the other projects
+Two-Part (why),"Score 0 means NOT APPLICABLE and 1-5 is a quality scale, so 0 is not a quality level below 1. The Two-Part sheets report (A) applicability and (B) quality on 1-5 only. The original sheets (Project Task / Stage Averages, mean over files including 0) are kept unchanged."
+Two-Part project score per scan,"The LLM scores each file and gives 0 when a stage is not in that file. Per scan, the project score of a task = the MAXIMUM over the project's files (Run 1-5 columns). No score is altered."
+Two-Part A. Applicability,Applicable_Runs = scans (of 5) with a project score of 1-5; Applicable = Yes if >= 3 of 5.
+Two-Part B. Quality,Quality_Mean = mean of the per-scan project scores that are 1-5; Quality_Std_Dev_Runs = their sample SD (run-to-run variability). Mean_incl_0 = mean of the 5 per-scan scores including 0; Mean_Files_incl_0 = the original mean over files (= Task_Avg_Score).
+Two-Part Stage / Project,Unit = task. Applicability_Rate = mean Applicable_Share; Quality_Mean = mean of Quality_Mean over applicable tasks only.

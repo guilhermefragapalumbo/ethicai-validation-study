@@ -1,0 +1,15 @@
+Item,Detail
+Sources,"LLM: EthicAI_Scan_Results_10projects_5runs.xlsx (5 scans per project). Experts: Expert_Evaluation_Analysis.xlsx (77 evaluations, 38 anonymous evaluators)."
+Why two parts,"In both rubrics 0 = NOT APPLICABLE and 1-5 = quality (1 = applicable but absent ... 5 = fully implemented). 0 is a category, not a quality level below 1, so averaging it with 1-5 mixes two questions. The comparison is therefore split into Part 1 (applicability) and Part 2 (quality, 1-5 only). The 0-inclusive mean is kept as a grey 'Secondary' column for transparency."
+LLM project score,"The LLM scores each file and gives 0 when a stage is not in that file; experts score the whole project. Per scan, the LLM project score of a task = MAXIMUM over the project's files (best evidence anywhere). No LLM score is altered."
+Part 1: applicability,Expert task applicable if >= 50% of experts scored 1-5 (50/50 counts as applicable). LLM task applicable if the project score was 1-5 in >= 3 of 5 scans. Agreement = share of tasks with the same verdict; Cohen's kappa corrects for chance (unstable when almost all tasks are applicable).
+Part 2: quality,Only tasks both sides judge applicable. Expert_Quality_Mean = mean of the experts' 1-5 scores; LLM_Quality_Mean = mean of the per-scan project scores that are 1-5. Bias = LLM - Expert; MAE = mean absolute difference.
+Human baseline,"Expert typical MAE: for each expert, the absolute gap between their 1-5 score and the mean of the other experts' 1-5 scores on the same task, averaged. 'MAE - Expert typical' compares the LLM with a typical expert on the same tasks (negative = LLM closer to consensus)."
+Confidence intervals,"Percentile bootstrap, 5,000 resamples of tasks (seed 20261206). Tasks within a project are not fully independent, so the intervals are approximate (somewhat narrow)."
+Main scope,"The 7 projects with >= 5 experts. The 3 projects with fewer experts (Movie Recommendation A, Pedestrian Detection B, Student Grade B) are shown in the tables and the 'All 10 projects' row."
+Sensitivity: EV-08,"EV-08 used 0 for 'absent' (where others used 1): applicability disagreement with the other experts on 53% of tasks, flagged as an outlier on applicability only. Kept in the main analysis (no recoding); the sensitivity row shows results without EV-08."
+Secondary columns,"Old approach: means with 0 counted as a number (Expert_Mean_incl_0, LLM_Mean_incl_0 with max over files, LLM_Mean_Files_incl_0 = mean over files). Not used for interpretation."
+RQ3 sheets,"RQ3 Before-After (check-level paired Wilcoxon, experts and platform), RQ3 Models (mixed model, GEE, Mann-Whitney, within-subject rater, platform run-level), RQ3 Concordance (does the platform register the same change as the experts)."
+RQ4 Consistency,"Platform run-to-run SD vs between-expert SD on 1-5 quality, plus applicability consistency."
+Confidence Subgroups / Expertise Moderator,Subgroup analyses of Part 1 and Part 2 agreement (exploratory).
+Pooled Checks,Descriptive per-check summary over all artefacts.

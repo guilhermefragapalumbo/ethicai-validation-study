@@ -1,0 +1,41 @@
+Project,Stage,P1: Agreement,P1: Only experts say N/A,P1: Only LLM says N/A,P2: N tasks,P2: Expert quality,P2: LLM quality,P2: Bias (LLM - Expert),P2: MAE,P2: Expert typical MAE,Secondary: Bias incl 0,Low_N
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,0.8,0,1,3,1.4,1,-0.4,0.4,0.62,-0.78,
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,1,0,0,3,2.2,3.33,1.13,1.2,0.51,0.64,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,0.8,0,1,4,1.5,2,0.5,0.5,0.19,0.46,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,0.6,0,2,0,,,,,,-0.53,
+Sample1_Movie_Recommendation_System_A,Data Ingestion,0.8,1,0,4,2.04,1.55,-0.49,0.82,0.96,-0.11,Yes
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,1,0,0,5,1.5,1.59,0.09,0.49,0.67,0.12,Yes
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,1,0,0,5,1.5,1.92,0.42,0.58,0.4,0.42,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,0.6,2,0,3,1.42,1.33,-0.08,0.25,0.72,0.15,Yes
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,0.8,1,0,4,3.59,2.2,-1.39,1.39,1.03,-0.79,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,1,0,0,5,3.5,2.6,-0.9,0.99,0.72,-0.38,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,1,0,0,5,2.8,2.76,-0.04,0.77,1.64,0.49,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,1,0,0,5,3.47,3,-0.47,0.72,1.01,-0.23,
+Sample1_Predictive_Maintenance_A,Data Ingestion,0.8,1,0,4,3.79,2.65,-1.14,1.14,0.92,-0.95,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,0.8,1,0,4,3.07,3.15,0.08,0.96,0.92,0.41,
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,1,0,0,5,2.87,3.16,0.29,0.61,0.91,0.41,
+Sample1_Predictive_Maintenance_A,Model Evaluation,0.8,1,0,4,2.61,2.25,-0.36,0.64,0.52,-0.15,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,0.6,1,1,3,1.31,1,-0.31,0.31,0.54,-0.82,
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,1,0,0,5,1.56,1.53,-0.02,0.07,0.38,-0.08,
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,1,0,0,5,1.38,1.87,0.49,0.54,0.19,0.44,
+Sample1_Student_Grade_Prediction_A,Model Evaluation,1,0,0,5,1.51,1.8,0.29,0.34,0.34,0.28,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,0.8,0,1,3,1.55,1.08,-0.46,0.46,0.88,-0.87,
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,1,0,0,3,2.41,2.43,0.02,0.02,0.72,-0.05,
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,1,0,0,5,2.28,2.08,-0.2,0.29,0.53,-0.17,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,0.8,1,0,2,2.3,2.9,0.6,0.6,0.51,0.24,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,0.8,1,0,4,2.66,2.35,-0.31,1.14,1.19,-0.1,
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,1,0,0,5,2.51,2.76,0.25,0.45,0.97,0.48,
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,1,0,0,5,1.77,1.84,0.06,0.58,0.66,0.03,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,0.6,2,0,3,1.92,1.53,-0.39,0.39,0.83,0.13,
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,1,0,0,5,2.6,2.32,-0.28,0.92,1.2,-0.32,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,1,0,0,5,3.2,2.48,-0.72,0.72,0.5,-0.6,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,1,0,0,5,2.8,2.76,-0.04,0.56,1.2,-0.04,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,1,0,0,5,3.1,3.12,0.02,0.62,0.6,0.02,Yes
+Sample2_Predictive_Maintenance_B,Data Ingestion,0.8,1,0,4,4.04,2.41,-1.63,1.63,0.75,-1.47,
+Sample2_Predictive_Maintenance_B,Data Preprocessing,1,0,0,5,3.53,2.92,-0.61,0.81,0.77,-0.45,
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,1,0,0,5,4.35,4.88,0.53,0.53,0.77,0.75,
+Sample2_Predictive_Maintenance_B,Model Evaluation,0.8,1,0,4,4.46,4.35,-0.11,0.61,0.73,0.05,
+Sample2_Student_Grade_Prediction_B,Data Ingestion,0.8,0,1,3,2.11,1.67,-0.44,0.44,0.56,-1.29,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,0.8,0,1,4,2.67,1.85,-0.82,0.82,0.83,-0.56,Yes
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,1,0,0,5,4,4.56,0.56,0.69,1.13,0.56,Yes
+Sample2_Student_Grade_Prediction_B,Model Evaluation,1,0,0,5,3.73,3.34,-0.39,0.39,0.87,-0.57,Yes

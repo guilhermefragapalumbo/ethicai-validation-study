@@ -1,0 +1,10 @@
+Project,"N checks (applicable both versions, both sides)",Expert mean change (quality),Platform mean change (quality),Same direction (quality),Sign agreement (checks where both changed),Spearman (expert vs platform change),Expert mean change (applicability share),Platform mean change (applicability share),Same direction (applicability),Low_N_version
+Agriculture,10,0.5457448107448106,-0.105,No,0.5,0.006465081838352358,0.05111111111111113,0.15,Yes,
+Entertainment,17,0.6116946778711485,0.5441176470588235,Yes,1,0.7668609365852394,0.0125,0.03,Yes,Yes
+Autonomous Driving/Safety,19,-0.3263157894736842,0.09473684210526316,No,0.25,-0.08844099307047684,0.1866666666666667,0,No,Yes
+Industrial IoT,17,1.148319327731093,1.002941176470588,Yes,0.9230769230769231,0.7982972849636016,0.04761904761904763,0.02,Yes,
+Education,17,1.83921568627451,1.445098039215686,Yes,0.8181818181818182,0.7133520324483174,0.02549019607843138,-0.02,No,Yes
+ALL 5 PROJECTS (pooled checks),80,0.7555544108669109,0.6452083333333334,Yes,0.8095238095238095,0.5850940050654204,0.06467740429505135,0.036,,
+,,,,,,,,,,
+"Pooled Spearman 95% bootstrap CI (5,000 resamples of checks, seed 20261206): 0.37 to 0.75.",,,,,,,,,,
+Quality changes use only checks that both experts and platform judge applicable in both versions. Applicability changes use all 20 checks.,,,,,,,,,,

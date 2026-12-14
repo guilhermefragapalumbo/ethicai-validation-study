@@ -1,0 +1,7 @@
+Expert ratings used,N checks,P1: Agreement,P2: N checks,P2: Expert quality,P2: Platform quality,P2: Bias (platform - expert),P2: MAE,P2: Expert typical MAE,P2: MAE - Expert typical,P2: Spearman,N ratings
+All ratings,140,0.8785714285714286,112,2.65619624452345,2.485714285714285,-0.1704819588091648,0.6710878261561035,0.7397820972794713,-0.06869427112336775,0.8043899247333429,1538
+Confidence >= 4,140,0.8642857142857143,111,2.683990633990634,2.491891891891893,-0.1920987420987421,0.6599875099875098,0.7109318109318109,-0.05094430094430093,0.8114721568248742,1258
+Confidence <= 3,105,0.8571428571428571,82,2.419715447154472,2.257317073170732,-0.1623983739837398,0.734349593495935,0.6703703703703703,0.02333333333333333,0.7125251471490285,278
+,,,,,,,,,,,
+MAIN scope (7 artefacts with >= 5 experts). Expert verdicts and quality recomputed from the selected ratings only; platform values unchanged.,,,,,,,,,,,
+"If disagreement remains when only confident ratings are used, it is more likely a genuine platform error; if it shrinks, it is concentrated in checks experts find hard to judge.",,,,,,,,,,,

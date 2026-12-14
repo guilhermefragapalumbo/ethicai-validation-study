@@ -1,0 +1,33 @@
+Outcome,Model,N_ratings,N_evaluators,After_effect (coef; OR for GEE),SE (log-odds for GEE),z,p_value,CI95_low,CI95_high
+Quality (1-5 ratings),Linear mixed model: fixed After + project + check; random intercept per evaluator,1248,38,0.7034565665887562,0.07974209475450224,8.821646443505788,1.127888916824746e-18,0.5471649328181515,0.859748200359361
+Score incl. 0 (secondary),Linear mixed model: fixed After + project + check; random intercept per evaluator,1538,38,0.733537202326287,0.08011224458133893,9.156368120250555,5.367332612449597e-20,0.5765200882261986,0.8905543164263755
+Applicability (0 vs 1-5),"GEE logistic: fixed After + project + check; exchangeable within evaluator (odds ratio). Excludes checks every rater judged applicable: Data Splitting, Model Training",1384,38,2.070481400892483,0.2177241593474334,3.342675168608507,0.0008297496706934661,1.351276403953647,3.172476940246159
+,,,,,,,,,
+Between-subjects rating-level Mann-Whitney U (secondary: ratings from the same evaluator are not independent),,,,,,,,,
+Project,N ratings Before,N ratings After,Mean quality Before,Mean quality After,U,p_value,,,
+Agriculture,121,217,1.702479338842975,2.216589861751152,15269,0.005697261168795575,,,
+Entertainment,65,132,1.630769230769231,2.234848484848485,5410.5,0.00134340818108777,,,
+Autonomous Driving/Safety,94,39,3.521276595744681,2.948717948717949,1428,0.03857004036047768,,,
+Industrial IoT,116,106,3.068965517241379,4.075471698113208,8339,1.978851835034933e-06,,,
+Education,303,55,1.62046204620462,3.290909090909091,12928.5,3.185181470816092e-14,,,
+ALL,699,549,2.131616595135908,2.739526411657559,232923,4.940426997412585e-12,,,
+,,,,,,,,,
+Within-subject rater (scored both versions of every project): EV-36 — paired Wilcoxon by check,,,,,,,,,
+Evaluator,Project,N pairs quality (both 1-5),Mean diff quality,W,p_value,N pairs incl. 0,Mean diff incl. 0,W,p_value
+EV-36,Agriculture,13,0.6153846153846154,2.5,0.15625,20,0.4,7,0.1067188163293824
+EV-36,Entertainment,16,1,3,0.01112251174142385,20,0.85,3.5,0.007444123503061015
+EV-36,Autonomous Driving/Safety,20,0.35,3,0.05320552981158747,20,0.35,3,0.05320552981158747
+EV-36,Industrial IoT,19,0.8947368421052632,7,0.01924373416167607,20,0.85,7,0.01924373416167607
+EV-36,Education,19,1.210526315789474,0,0.00660614735270243,20,1.15,0,0.00660614735270243
+EV-36,ALL 5 PROJECTS,87,0.8160919540229885,58.5,3.495270226427397e-07,100,0.72,78.5,2.588101430407831e-07
+"Applicability transitions (Before -> After) for this rater: N/A->applicable 2, applicable->N/A 1, stayed applicable 87, stayed N/A 10",,,,,,,,,
+,,,,,,,,,
+"Platform run-level: per run, artefact quality = mean of the run's 1-5 check scores (max over files). Mann-Whitney exact, 5 vs 5 runs",,,,,,,,,
+Project,Mean quality Before,SD Before,Mean quality After,SD After,Diff,U,p_value,Mean applicable checks Before,Mean applicable checks After
+Agriculture,2.037008547008547,0.1526004888496941,2.022115384615385,0.1321721969438747,-0.0148931623931623,13,1,10.8,13.8
+Entertainment,1.546993464052288,0.03677479890506675,2.021578947368421,0.07749542029181458,0.4745854833161334,25,0.007936507936507936,19,19.6
+Autonomous Driving/Safety,2.630701754385965,0.0879733164167082,2.724619883040936,0.100495804166339,0.09391812865497062,19,0.2222222222222222,19.4,19.4
+Industrial IoT,2.610526315789474,0.07981974151633218,3.426432748538012,0.1188672195714593,0.8159064327485379,25,0.007936507936507936,19,19.4
+Education,1.636302294197031,0.07560316478390329,3.038807189542484,0.08841288712106384,1.402504895345453,25,0.007936507936507936,17.2,16.8
+,,,,,,,,,
+Mixed model: project and check as fixed effects absorb baseline differences; the random intercept per evaluator absorbs rater severity. Linear coefficients are in score points; the GEE row is an odds ratio of judging a check applicable in the After vs Before version.,,,,,,,,,

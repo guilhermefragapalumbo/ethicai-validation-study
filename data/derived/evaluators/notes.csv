@@ -1,0 +1,22 @@
+Item,Detail
+Data,"77 project evaluations by 38 anonymous evaluators (EV-01 to EV-38); 20 tasks each, scored 0-5 with a 1-5 confidence."
+Pool,All evaluators are treated as one pool. Some evaluations were done by a team; Team_Size gives the number of people where known.
+Anonymity,"No names, institutions or file names are in this workbook. Evaluator IDs are assigned in an arbitrary order."
+Projects,E1 = Crop Yield A + Movie Recommendation B; E2 = Movie Recommendation A + Pedestrian Detection B; E3 = Pedestrian Detection A + Predictive Maintenance B; E4 = Predictive Maintenance A + Student Grade B; E5 = Student Grade A + Crop Yield B.
+Counting,Two byte-identical submissions are counted once. Two near-identical submissions are counted as two evaluations. One submission contained only a profile (no scores) and is excluded. Two evaluators left Sample 2 of E4 blank; only their Sample 1 is used.
+WHY TWO PARTS,"The rubric's 0 means NOT APPLICABLE and 1-5 is a quality scale (1 = applicable but absent ... 5 = fully implemented). 0 is a category, not a quality level below 1, so averaging 0 with 1-5 mixes two questions. Results are therefore reported as (A) applicability and (B) quality on 1-5 only. The mean including 0 is kept as a secondary, clearly labelled column."
+A. Applicable_Share,Share of evaluators who scored the task 1-5 (i.e. judged it applicable).
+A. Applicable,Yes if Applicable_Share >= 50% (a 50/50 split counts as applicable).
+B. Quality_*,Mean / SD / Median / Min / Max of the 1-5 scores only (0 excluded); N_Applicable gives how many scores were used. Quality_Std_Dev is the sample SD (STDEV.S).
+B. Quality_Conf_Weighted_Mean,Sum(score x confidence) / Sum(confidence) over the 1-5 scores: more confident evaluators count more.
+Mean_incl_0 (secondary),Plain mean with 0 counted as a number; not used for interpretation; kept for transparency and continuity.
+'NOT APPLICABLE' text,Two cells contained the text 'NOT APPLICABLE' (no confidence); recorded as 0 per the rubric.
+Blank scores,Two task scores were left blank; excluded (N is 1 lower).
+Stage / project aggregation,Unit = task. Applicability_Rate = mean Applicable_Share of the tasks; Applicable_Tasks = tasks judged applicable; Quality_Mean = mean of the tasks' Quality_Mean over applicable tasks only. Between_Evaluator_SD = SD across evaluators of each evaluator's mean 1-5 score over the same tasks.
+Agreement,"Krippendorff's alpha: applicability (nominal, 0 vs 1-5) and quality (ordinal and interval, 1-5 only, 0 = missing). Alpha on 0-5 kept as secondary. Applicability_Majority_Agreement = average share of evaluators agreeing with the majority applicability verdict."
+Evaluator Consistency,"For each evaluator: how often their applicability verdict differs from the other evaluators' majority, and their mean absolute gap on 1-5 scores to the mean of the other evaluators' 1-5 scores. Outlier = above Q3 + 1.5 x IQR."
+Leave-One-Out,Change in project Quality_Mean and quality alpha when each evaluator is removed in turn.
+Low_N,Flagged when fewer than 5 evaluators scored the project; spread and alpha are unreliable there.
+Eval_1..Eval_N,Individual raw scores (0-5) in Evaluator_ID order; see the 'Eval Columns' sheet.
+Profile fields,From each evaluator's profile sheet. Years_Exp parsed to a number (months converted to years). Degree_Level normalised to BSc / MSc / PhD. Familiarity values outside 1-5 left blank. Many profiles were left empty.
+Comparison with LLM,"See LLM_vs_Expert_Comparison.xlsx. Task, stage and project names match the LLM workbook."

@@ -1,0 +1,13 @@
+Project,N_Evaluators,Alpha_Applicability (nominal),Applicability_Majority_Agreement,"Alpha_Quality (ordinal, 1-5)","Alpha_Quality (interval, 1-5)",Mean_Quality_Std_Dev,Alpha_Quality: Data Ingestion,Alpha_Quality: Data Preprocessing,Alpha_Quality: Model Training & Tuning,Alpha_Quality: Model Evaluation,"Alpha_incl_0 (ordinal 0-5, secondary)",Low_N
+Sample1_Crop_Yield_Prediction_A,9,0.43,0.85,0.6,0.56,0.44,0.43,0.59,0.83,-0.05,0.59,
+Sample1_Movie_Recommendation_System_A,4,0.65,0.94,0.26,0.27,0.65,0.42,0.15,0.42,0.01,0.54,Yes
+Sample1_Pedestrian_Detection_Safety_System_A,6,0.23,0.82,0.36,0.39,1.08,0.3,0.58,0.29,0.29,0.48,
+Sample1_Predictive_Maintenance_A,7,0.38,0.9,0.55,0.59,0.87,0.38,0.48,0.44,0.78,0.62,
+Sample1_Student_Grade_Prediction_A,17,0.36,0.94,0.7,0.64,0.48,0.63,0.65,0.77,0.74,0.64,
+Sample2_Crop_Yield_Prediction_B,15,0.51,0.88,0.67,0.61,0.63,0.52,0.47,0.76,0.85,0.71,
+Sample2_Movie_Recommendation_System_B,8,0.45,0.9,0.31,0.3,1.05,0.17,0.25,0.46,0.18,0.4,
+Sample2_Pedestrian_Detection_Safety_System_B,2,0,0.97,0.63,0.68,0.63,0.22,0.56,0.53,0.81,0.62,Yes
+Sample2_Predictive_Maintenance_B,6,0.52,0.93,0.21,0.38,0.76,0,0.37,0.06,0.18,0.47,
+Sample2_Student_Grade_Prediction_B,3,0.57,0.97,0.59,0.64,0.76,0.79,0.8,0.13,0.47,0.67,Yes
+,,,,,,,,,,,,
+"Krippendorff's alpha: 1 = perfect agreement, 0 = chance level, < 0 = systematic disagreement; >= 0.80 reliable, 0.67-0.80 tentative, < 0.67 low. Applicability alpha is on 0 vs 1-5; quality alpha uses 1-5 scores only (0 treated as missing). Blank = not computable (e.g. no variation). Stage-level alpha uses 5 tasks and is indicative only.",,,,,,,,,,,,

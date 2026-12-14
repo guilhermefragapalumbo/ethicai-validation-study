@@ -1,0 +1,7 @@
+# Tested with Python 3.13. Versions are pinned so that the statistics are recomputed
+# exactly as reported (SciPy's Wilcoxon defaults and NumPy's random generator matter).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+krippendorff==0.9.0
+openpyxl==3.1.5

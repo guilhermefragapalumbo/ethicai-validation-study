@@ -1,0 +1,201 @@
+Project,Stage,Task,Subtask,N_Experts,Expert_Applicable_Share,LLM_Applicable_Share,Expert_Applicable,LLM_Applicable,Applicability_Agree,Both_Applicable,Expert_Quality_Mean,Expert_Quality_Median,Expert_Quality_Std_Dev,Expert_Quality_Conf_Weighted,Expert_Quality_Min,Expert_Quality_Max,LLM_Quality_Mean,LLM_Quality_Std_Dev_Runs,Quality_Diff,Quality_Abs_Diff,Expert_Typical_Quality_Abs_Diff,LLM_Within_Expert_Quality_Range,Expert_Mean_incl_0,LLM_Mean_incl_0,LLM_Mean_Files_incl_0,Diff_incl_0,Low_N
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Data Collection,Raw Data Acquisition,9,1,0.2,Yes,No,No,No,3.22,4,1.09,3.27,1,4,1,,,,,,3.22,0.2,0.2,-3.02,
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,9,1,0.8,Yes,Yes,Yes,Yes,1.44,1,1.01,1.39,1,4,1,0,-0.44,0.44,0.78,Yes,1.44,0.8,0.8,-0.64,
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Dataset Versioning,Version Control Implementation,9,0.89,0.8,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.89,0.8,0.8,-0.09,
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Schema Validation,Schema Conformance Check,9,0.89,1,Yes,Yes,Yes,Yes,1.75,1,1.16,1.62,1,4,1,0,-0.75,0.75,1.07,Yes,1.56,1,1,-0.56,
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,9,0,0.4,No,No,Yes,No,,,,,,,1,0,,,,,0,0.4,0.4,0.4,
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Handle Missing Values,Missing Data Management,9,1,1,Yes,Yes,Yes,Yes,2,2,0.71,1.98,1,3,5,0,3,3,0.5,No,2,5,5,3,
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,9,0.22,0,No,No,Yes,No,1,1,0,1,1,1,,,,,,,0.22,0,0,-0.22,
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,9,0.11,0.2,No,No,Yes,No,3,3,,3,3,3,1,,,,,,0.33,0.2,0.2,-0.13,
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,9,0.89,1,Yes,Yes,Yes,Yes,1.5,1.5,0.53,1.5,1,2,2,0,0.5,0.5,0.57,Yes,1.33,2,2,0.67,
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Data Splitting,Dataset Partitioning,9,1,1,Yes,Yes,Yes,Yes,3.11,3,0.78,3.15,2,5,3,0,-0.11,0.11,0.47,Yes,3.11,3,3,-0.11,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Model Training,Training Process Implementation,9,1,1,Yes,Yes,Yes,Yes,3,3,1.12,3.02,1,5,5,0,2,2,0.75,Yes,3,5,5,2,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,9,0.78,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.78,1,1,0.22,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,9,0.78,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.78,1,1,0.22,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,9,0.78,0.4,Yes,No,No,No,1,1,0,1,1,1,1,0,,,,,0.78,0.4,0.4,-0.38,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,9,0.78,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.78,1,1,0.22,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,9,0.78,0,Yes,No,No,No,1.29,1,0.76,1.29,1,3,,,,,,,1,0,0,-1,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,9,0.22,0,No,No,Yes,No,1,1,0,1,1,1,,,,,,,0.22,0,0,-0.22,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,9,0.22,0,No,No,Yes,No,1.5,1.5,0.71,1.5,1,2,,,,,,,0.33,0,0,-0.33,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,9,0.44,0,No,No,Yes,No,1,1,0,1,1,1,,,,,,,0.44,0,0,-0.44,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,9,0.67,0,Yes,No,No,No,1,1,0,1,1,1,,,,,,,0.67,0,0,-0.67,
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Data Collection,Raw Data Acquisition,4,1,1,Yes,Yes,Yes,Yes,3.75,3.5,0.96,3.8,3,5,1.8,0.45,-1.95,1.95,1,No,3.75,1.8,0.6,-1.95,Yes
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,4,1,1,Yes,Yes,Yes,Yes,1.75,1,1.5,1.64,1,4,2.4,0.55,0.65,0.65,1.5,Yes,1.75,2.4,0.87,0.65,Yes
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Dataset Versioning,Version Control Implementation,4,0.75,1,Yes,Yes,Yes,Yes,1.33,1,0.58,1.25,1,2,1,0,-0.33,0.33,0.67,Yes,1,1,0.67,0,Yes
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Schema Validation,Schema Conformance Check,4,0.75,1,Yes,Yes,Yes,Yes,1.33,1,0.58,1.27,1,2,1,0,-0.33,0.33,0.67,Yes,1,1,0.87,0,Yes
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,4,0.25,1,No,Yes,No,No,1,1,,1,1,1,1,0,,,,,0.25,1,0.67,0.75,Yes
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Handle Missing Values,Missing Data Management,4,1,0.8,Yes,Yes,Yes,Yes,1.5,1.5,0.58,1.5,1,2,1.75,0.5,0.25,0.25,0.67,Yes,1.5,1.4,0.6,-0.1,Yes
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,4,0.5,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.5,1,0.4,0.5,Yes
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,4,1,1,Yes,Yes,Yes,Yes,2,1,2,2.07,1,5,1,0,-1,1,2,Yes,2,1,0.67,-1,Yes
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,4,1,1,Yes,Yes,Yes,Yes,2,2,0.82,2,1,3,2.2,0.45,0.2,0.2,0.67,Yes,2,2.2,0.93,0.2,Yes
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Data Splitting,Dataset Partitioning,4,1,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,2,0,1,1,0,No,1,2,1,1,Yes
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Model Training,Training Process Implementation,4,1,1,Yes,Yes,Yes,Yes,2.5,3,1,2.6,1,3,5,0,2.5,2.5,1,No,2.5,5,1.67,2.5,Yes
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,4,1,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,1,0.33,0,Yes
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,4,1,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,1,0.33,0,Yes
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,4,1,1,Yes,Yes,Yes,Yes,1.75,2,0.5,1.73,1,2,1.6,0.55,-0.15,0.15,0.5,Yes,1.75,1.6,0.53,-0.15,Yes
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,4,1,1,Yes,Yes,Yes,Yes,1.25,1,0.5,1.08,1,2,1,0,-0.25,0.25,0.5,Yes,1.25,1,0.33,-0.25,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,4,1,0.8,Yes,Yes,Yes,Yes,1.75,1,1.5,1.6,1,4,2,0,0.25,0.25,1.5,Yes,1.75,1.6,0.53,-0.15,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,4,0,0.6,No,Yes,No,No,,,,,,,1,0,,,,,0,0.6,0.2,0.6,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,4,0,0.8,No,Yes,No,No,,,,,,,1,0,,,,,0,0.8,0.27,0.8,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,4,1,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,1,0.33,0,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,4,1,1,Yes,Yes,Yes,Yes,1.5,1.5,0.58,1.25,1,2,1,0,-0.5,0.5,0.67,Yes,1.5,1,0.33,-0.5,Yes
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Data Collection,Raw Data Acquisition,6,0.83,0.6,Yes,Yes,Yes,Yes,3.2,3,0.84,3.32,2,4,1,0,-2.2,2.2,0.8,No,2.67,0.6,0.15,-2.07,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.68,4,5,3,0,-1.67,1.67,0.53,No,4.67,3,1.6,-1.67,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Dataset Versioning,Version Control Implementation,6,0.83,1,Yes,Yes,Yes,Yes,4,4,1.22,4.1,2,5,3.8,0.45,-0.2,0.2,1,Yes,3.33,3.8,2,0.47,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Schema Validation,Schema Conformance Check,6,1,1,Yes,Yes,Yes,Yes,2.5,2,1.76,2.28,1,5,1,0,-1.5,1.5,1.8,Yes,2.5,1,0.55,-1.5,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,6,0.17,1,No,Yes,No,No,1,1,,1,1,1,1,0,,,,,0.17,1,0.4,0.83,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Handle Missing Values,Missing Data Management,6,0.5,0.8,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.5,0.8,0.35,0.3,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,6,0.83,1,Yes,Yes,Yes,Yes,5,5,0,5,5,5,4,0,-1,1,0,No,4.17,4,1.65,-0.17,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,5,0.6,1,Yes,Yes,Yes,Yes,3.67,4,1.53,3.67,2,5,1,0,-2.67,2.67,1.67,No,2.2,1,0.75,-1.2,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,6,1,1,Yes,Yes,Yes,Yes,3.17,3.5,1.47,3.04,1,5,3.4,0.55,0.23,0.23,1.4,Yes,3.17,3.4,1.35,0.23,
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Data Splitting,Dataset Partitioning,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.71,4,5,3.6,0.55,-1.07,1.07,0.53,No,4.67,3.6,1.8,-1.07,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Model Training,Training Process Implementation,6,1,1,Yes,Yes,Yes,Yes,4.5,5,0.84,4.56,3,5,5,0,0.5,0.5,0.8,Yes,4.5,5,1.6,0.5,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,6,0.67,1,Yes,Yes,Yes,Yes,1.5,1,1,1.35,1,3,1,0,-0.5,0.5,1,Yes,1,1,0.65,0,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,6,0.5,1,Yes,Yes,Yes,Yes,2,1,1.73,1.69,1,4,1.8,0.45,-0.2,0.2,2,Yes,1,1.8,0.95,0.8,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,6,1,1,Yes,Yes,Yes,Yes,3.67,4.5,1.75,3.81,1,5,5,0,1.33,1.33,1.73,Yes,3.67,5,2.7,1.33,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,6,0.5,1,Yes,Yes,Yes,Yes,2.33,1,2.31,2.33,1,5,1,0,-1.33,1.33,2.67,Yes,1.17,1,0.55,-0.17,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.77,4,5,4.8,0.45,0.13,0.13,0.53,Yes,4.67,4.8,2.4,0.13,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,6,1,1,Yes,Yes,Yes,Yes,4.5,5,0.84,4.57,3,5,5,0,0.5,0.5,0.8,Yes,4.5,5,1.75,0.5,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,6,1,1,Yes,Yes,Yes,Yes,3.83,4,1.17,3.93,2,5,2,0,-1.83,1.83,1.07,Yes,3.83,2,1,-1.83,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,6,0.83,1,Yes,Yes,Yes,Yes,3,3,2,3.09,1,5,2.2,1.1,-0.8,0.8,2,Yes,2.5,2.2,0.9,-0.3,
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,6,0.5,1,Yes,Yes,Yes,Yes,1.33,1,0.58,1.33,1,2,1,0,-0.33,0.33,0.67,Yes,0.67,1,0.75,0.33,
+Sample1_Predictive_Maintenance_A,Data Ingestion,Data Collection,Raw Data Acquisition,7,1,1,Yes,Yes,Yes,Yes,3.86,4,1.07,3.87,2,5,2.8,0.45,-1.06,1.06,0.9,Yes,3.86,2.8,1.33,-1.06,
+Sample1_Predictive_Maintenance_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,7,1,1,Yes,Yes,Yes,Yes,4.57,5,0.79,4.58,3,5,2.8,1.1,-1.77,1.77,0.71,No,4.57,2.8,1.4,-1.77,
+Sample1_Predictive_Maintenance_A,Data Ingestion,Dataset Versioning,Version Control Implementation,7,1,1,Yes,Yes,Yes,Yes,2.71,3,1.5,2.75,1,5,2,0,-0.71,0.71,1.38,Yes,2.71,2,1.13,-0.71,
+Sample1_Predictive_Maintenance_A,Data Ingestion,Schema Validation,Schema Conformance Check,7,1,0.8,Yes,Yes,Yes,Yes,4,4,0.82,4.04,3,5,3,0.82,-1,1,0.67,Yes,4,2.4,0.93,-1.6,
+Sample1_Predictive_Maintenance_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,7,0.43,0.8,No,Yes,No,No,1,1,0,1,1,1,1,0,,,,,0.43,0.8,0.47,0.37,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Handle Missing Values,Missing Data Management,7,1,1,Yes,Yes,Yes,Yes,2.86,3,1.35,2.89,1,5,1.8,1.79,-1.06,1.06,1.19,Yes,2.86,1.8,0.93,-1.06,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,7,0.86,1,Yes,Yes,Yes,Yes,4.5,5,0.84,4.56,3,5,3.8,1.1,-0.7,0.7,0.8,Yes,3.86,3.8,2,-0.06,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,7,0.14,1,No,Yes,No,No,1,1,,1,1,1,1,0,,,,,0.14,1,0.67,0.86,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,7,0.86,1,Yes,Yes,Yes,Yes,1.5,1,0.84,1.52,1,3,3,0,1.5,1.5,0.8,Yes,1.29,3,1.6,1.71,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Data Splitting,Dataset Partitioning,7,1,1,Yes,Yes,Yes,Yes,3.43,3,0.98,3.5,2,5,4,0,0.57,0.57,0.9,Yes,3.43,4,2.47,0.57,
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Model Training,Training Process Implementation,7,1,1,Yes,Yes,Yes,Yes,4.57,5,0.53,4.63,4,5,5,0,0.43,0.43,0.57,Yes,4.57,5,1.8,0.43,
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,7,0.71,1,Yes,Yes,Yes,Yes,1.8,1,1.79,1.91,1,5,1,0,-0.8,0.8,1.6,Yes,1.29,1,0.4,-0.29,
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,7,1,1,Yes,Yes,Yes,Yes,4.14,4,0.69,4.23,3,5,4.8,0.45,0.66,0.66,0.57,Yes,4.14,4.8,2.13,0.66,
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,7,1,1,Yes,Yes,Yes,Yes,2.86,2,1.77,3.32,1,5,4,0,1.14,1.14,1.81,Yes,2.86,4,1.53,1.14,
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,7,0.71,0.8,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.71,0.8,0.4,0.09,
+Sample1_Predictive_Maintenance_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,7,1,1,Yes,Yes,Yes,Yes,4.43,5,0.79,4.48,3,5,5,0,0.57,0.57,0.76,Yes,4.43,5,1.67,0.57,
+Sample1_Predictive_Maintenance_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,6,1,1,Yes,Yes,Yes,Yes,1.33,1,0.52,1.33,1,2,1,0,-0.33,0.33,0.53,Yes,1.33,1,0.33,-0.33,
+Sample1_Predictive_Maintenance_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,7,0.86,1,Yes,Yes,Yes,Yes,3.67,3.5,0.82,3.73,3,5,2,0,-1.67,1.67,0.8,No,3.14,2,0.67,-1.14,
+Sample1_Predictive_Maintenance_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,7,0.29,1,No,Yes,No,No,2,2,1.41,1.86,1,3,1,0,,,,,0.57,1,0.33,0.43,
+Sample1_Predictive_Maintenance_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,7,0.86,0.6,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.86,0.6,0.2,-0.26,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Data Collection,Raw Data Acquisition,17,1,0.2,Yes,No,No,No,3.94,4,0.97,3.99,2,5,2,,,,,,3.94,0.4,0.4,-3.54,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,17,0.94,0.8,Yes,Yes,Yes,Yes,1.62,1,1.41,1.72,1,5,1,0,-0.62,0.62,1.08,Yes,1.53,0.8,0.8,-0.73,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Dataset Versioning,Version Control Implementation,17,0.88,0.8,Yes,Yes,Yes,Yes,1.07,1,0.26,1.05,1,2,1,0,-0.07,0.07,0.13,Yes,0.94,0.8,0.8,-0.14,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Schema Validation,Schema Conformance Check,17,0.94,0.8,Yes,Yes,Yes,Yes,1.25,1,0.45,1.25,1,2,1,0,-0.25,0.25,0.4,Yes,1.18,0.8,0.8,-0.38,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,17,0.06,0.8,No,Yes,No,No,2,2,,2,2,2,1,0,,,,,0.12,0.8,0.8,0.68,
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Handle Missing Values,Missing Data Management,17,0.88,1,Yes,Yes,Yes,Yes,1.07,1,0.26,1.06,1,2,1,0,-0.07,0.07,0.13,Yes,0.94,1,1,0.06,
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,17,0.88,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.88,1,1,0.12,
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,17,1,0.6,Yes,Yes,Yes,Yes,1.76,1,1.15,1.8,1,4,1.67,0.58,-0.1,0.1,0.96,Yes,1.76,1,1,-0.76,
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,17,0.88,1,Yes,Yes,Yes,Yes,1.07,1,0.26,1.06,1,2,1,0,-0.07,0.07,0.13,Yes,0.94,1,1,0.06,
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Data Splitting,Dataset Partitioning,17,1,1,Yes,Yes,Yes,Yes,2.88,3,0.86,2.93,2,5,3,0,0.12,0.12,0.66,Yes,2.88,3,3,0.12,
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Model Training,Training Process Implementation,17,1,1,Yes,Yes,Yes,Yes,2.71,3,0.69,2.73,1,4,5,0,2.29,2.29,0.57,No,2.71,5,5,2.29,
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,17,0.94,1,Yes,Yes,Yes,Yes,1.06,1,0.25,1.04,1,2,1,0,-0.06,0.06,0.12,Yes,1,1,1,0,
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,17,0.88,1,Yes,Yes,Yes,Yes,1.07,1,0.26,1.06,1,2,1,0,-0.07,0.07,0.13,Yes,0.94,1,1,0.06,
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,17,0.94,0.6,Yes,Yes,Yes,Yes,1.06,1,0.25,1.04,1,2,1.33,0.58,0.27,0.27,0.12,Yes,1,0.8,0.8,-0.2,
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,17,0.94,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.94,1,1,0.06,
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,17,1,1,Yes,Yes,Yes,Yes,3.41,4,1.5,3.42,1,5,5,0,1.59,1.59,1.41,Yes,3.41,5,5,1.59,
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,17,0.94,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.94,1,1,0.06,
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,17,0.88,1,Yes,Yes,Yes,Yes,1.07,1,0.26,1.06,1,2,1,0,-0.07,0.07,0.13,Yes,0.94,1,1,0.06,
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,17,0.88,0.6,Yes,Yes,Yes,Yes,1.07,1,0.26,1.03,1,2,1,0,-0.07,0.07,0.13,Yes,0.94,0.6,0.6,-0.34,
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,17,0.94,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.94,1,1,0.06,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Data Collection,Raw Data Acquisition,15,1,0.4,Yes,No,No,No,4.13,4,0.92,4.15,3,5,2,0,,,,,4.13,0.8,0.8,-3.33,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,15,0.93,0.8,Yes,Yes,Yes,Yes,2,1,1.71,2.02,1,5,1.25,0.5,-0.75,0.75,1.54,Yes,1.87,1,1,-0.87,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Dataset Versioning,Version Control Implementation,15,0.93,1,Yes,Yes,Yes,Yes,1.64,1,1.45,1.7,1,5,1,0,-0.64,0.64,1.09,Yes,1.53,1,1,-0.53,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Schema Validation,Schema Conformance Check,15,0.93,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.93,1,1,0.07,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,15,0.07,0.4,No,No,Yes,No,1,1,,1,1,1,1,0,,,,,0.07,0.4,0.4,0.33,
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Handle Missing Values,Missing Data Management,15,1,1,Yes,Yes,Yes,Yes,2.8,3,0.86,2.8,1,4,2.8,0.84,0,0,0.71,Yes,2.8,2.8,2.8,0,
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,15,0.33,0,No,No,Yes,No,1.2,1,0.45,1.17,1,2,,,,,,,0.4,0,0,-0.4,
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,15,0.13,0.2,No,No,Yes,No,1,1,0,1,1,1,1,,,,,,0.13,0.2,0.2,0.07,
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,15,0.8,0.8,Yes,Yes,Yes,Yes,1.5,1,1.24,1.45,1,5,1.5,0.58,0,0,0.91,Yes,1.2,1.2,1.2,0,
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Data Splitting,Dataset Partitioning,15,1,1,Yes,Yes,Yes,Yes,2.93,3,0.8,2.95,2,5,3,0,0.07,0.07,0.53,Yes,2.93,3,3,0.07,
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Model Training,Training Process Implementation,15,1,1,Yes,Yes,Yes,Yes,4.2,4,0.94,4.24,2,5,3.6,0.55,-0.6,0.6,0.8,Yes,4.2,3.6,3.6,-0.6,
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,15,0.87,1,Yes,Yes,Yes,Yes,1.08,1,0.28,1.07,1,2,1,0,-0.08,0.08,0.15,Yes,0.93,1,1,0.07,
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,15,0.93,1,Yes,Yes,Yes,Yes,3.57,4,1.09,3.58,1,5,3.8,0.45,0.23,0.23,0.9,Yes,3.33,3.8,3.8,0.47,
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,15,0.87,0.6,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.87,0.6,0.6,-0.27,
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,15,0.87,0.8,Yes,Yes,Yes,Yes,1.54,1,0.97,1.47,1,4,1,0,-0.54,0.54,0.81,Yes,1.33,0.8,0.8,-0.53,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,15,1,1,Yes,Yes,Yes,Yes,3.6,4,1.18,3.64,1,5,4.8,0.45,1.2,1.2,1.03,Yes,3.6,4.8,4.8,1.2,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,15,0.27,0,No,No,Yes,No,1,1,0,1,1,1,,,,,,,0.27,0,0,-0.27,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,15,0.27,0,No,No,Yes,No,1,1,0,1,1,1,,,,,,,0.27,0,0,-0.27,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,15,0.33,1,No,Yes,No,No,1,1,0,1,1,1,1,0,,,,,0.33,1,1,0.67,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,15,0.93,0.8,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.93,0.8,0.8,-0.13,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Data Collection,Raw Data Acquisition,8,1,1,Yes,Yes,Yes,Yes,3.5,4,1.41,3.46,1,5,1.4,0.55,-2.1,2.1,1.29,Yes,3.5,1.4,0.6,-2.1,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,8,0.88,1,Yes,Yes,Yes,Yes,2,1,1.29,1.93,1,4,3,0,1,1,1.33,Yes,1.75,3,1.67,1.25,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Dataset Versioning,Version Control Implementation,8,1,1,Yes,Yes,Yes,Yes,2,2,1.31,1.97,1,5,1.2,0.45,-0.8,0.8,0.86,Yes,2,1.2,0.67,-0.8,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Schema Validation,Schema Conformance Check,8,1,1,Yes,Yes,Yes,Yes,3.12,3.5,1.46,3.09,1,5,3.8,0.45,0.67,0.67,1.29,Yes,3.12,3.8,1.73,0.67,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,8,0.38,1,No,Yes,No,No,1.33,1,0.58,1.27,1,2,1,0,,,,,0.5,1,0.8,0.5,
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Handle Missing Values,Missing Data Management,8,1,1,Yes,Yes,Yes,Yes,2.5,2,1.07,2.47,1,4,3.8,0.45,1.3,1.3,1,Yes,2.5,3.8,1.73,1.3,
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,8,0.5,1,Yes,Yes,Yes,Yes,1.5,1,1,1.38,1,3,1,0,-0.5,0.5,1,Yes,0.75,1,0.47,0.25,
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,8,0.88,1,Yes,Yes,Yes,Yes,3.43,3,1.27,3.55,2,5,3.6,0.55,0.17,0.17,1.24,Yes,3,3.6,2.4,0.6,
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,8,1,1,Yes,Yes,Yes,Yes,3.25,3.5,1.04,3.22,1,4,3.4,0.55,0.15,0.15,0.86,Yes,3.25,3.4,1.73,0.15,
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Data Splitting,Dataset Partitioning,8,1,1,Yes,Yes,Yes,Yes,1.88,2,0.99,1.79,1,4,2,0,0.12,0.12,0.75,Yes,1.88,2,1.33,0.12,
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Model Training,Training Process Implementation,8,1,1,Yes,Yes,Yes,Yes,3.38,3.5,0.74,3.5,2,4,5,0,1.62,1.62,0.71,No,3.38,5,1.67,1.62,
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,8,1,1,Yes,Yes,Yes,Yes,1.38,1,0.74,1.15,1,3,1,0,-0.38,0.38,0.64,Yes,1.38,1,0.33,-0.38,
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,8,1,1,Yes,Yes,Yes,Yes,1.5,1,0.93,1.44,1,3,1.2,0.45,-0.3,0.3,0.86,Yes,1.5,1.2,0.4,-0.3,
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,8,1,1,Yes,Yes,Yes,Yes,1.12,1,0.35,1.06,1,2,1,0,-0.12,0.12,0.25,Yes,1.12,1,0.33,-0.12,
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,8,1,0.8,Yes,Yes,Yes,Yes,1.5,1,1.07,1.44,1,4,1,0,-0.5,0.5,0.86,Yes,1.5,0.8,0.27,-0.7,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,8,0.88,1,Yes,Yes,Yes,Yes,2.43,2,1.51,2.43,1,4,2,0,-0.43,0.43,1.57,Yes,2.12,2,1.07,-0.12,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,8,0.25,0.8,No,Yes,No,No,2.5,2.5,2.12,2.12,1,4,1,0,,,,,0.62,0.8,0.33,0.18,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,8,0.12,1,No,Yes,No,No,3,3,,3,3,3,1,0,,,,,0.38,1,0.47,0.62,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,8,0.75,1,Yes,Yes,Yes,Yes,2.33,2,1.03,2.35,1,4,1.6,0.55,-0.73,0.73,0.93,Yes,1.75,1.6,0.6,-0.15,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,8,0.88,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.88,1,0.47,0.12,
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Data Collection,Raw Data Acquisition,2,1,0.8,Yes,Yes,Yes,Yes,2,2,0,2,2,2,1,0,-1,1,0,No,2,0.8,0.2,-1.2,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.62,4,5,3,0,-1.5,1.5,1,No,4.5,3,1.8,-1.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Dataset Versioning,Version Control Implementation,2,1,1,Yes,Yes,Yes,Yes,2.5,2.5,2.12,2.88,1,4,3.8,0.45,1.3,1.3,3,Yes,2.5,3.8,1.8,1.3,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Schema Validation,Schema Conformance Check,2,1,1,Yes,Yes,Yes,Yes,2.5,2.5,0.71,2.75,2,3,2.8,0.45,0.3,0.3,1,Yes,2.5,2.8,1.1,0.3,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,2,1,1,Yes,Yes,Yes,Yes,1.5,1.5,0.71,1.5,1,2,1,0,-0.5,0.5,1,Yes,1.5,1,0.5,-0.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Handle Missing Values,Missing Data Management,2,1,0.6,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,0.6,0.25,-0.4,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.62,4,5,3.2,0.45,-1.3,1.3,1,No,4.5,3.2,1.35,-1.3,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,2,0.5,1,Yes,Yes,Yes,Yes,2,2,,2,2,2,1.2,0.45,-0.8,0.8,,No,1,1.2,0.6,0.2,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,2,1,1,Yes,Yes,Yes,Yes,4,4,0,4,4,4,3.4,1.34,-0.6,0.6,0,No,4,3.4,1.05,-0.6,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Data Splitting,Dataset Partitioning,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.57,4,5,3.6,0.55,-0.9,0.9,1,No,4.5,3.6,1.7,-0.9,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Model Training,Training Process Implementation,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.62,4,5,5,0,0.5,0.5,1,Yes,4.5,5,1.9,0.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,2,1,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,1,0.7,0,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,2,1,1,Yes,Yes,Yes,Yes,1.5,1.5,0.71,1.29,1,2,1.8,0.45,0.3,0.3,1,Yes,1.5,1.8,0.95,0.3,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.71,4,5,5,0,0.5,0.5,1,Yes,4.5,5,2.75,0.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,2,1,1,Yes,Yes,Yes,Yes,2.5,2.5,2.12,1.86,1,4,1,0,-1.5,1.5,3,Yes,2.5,1,0.75,-1.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.67,4,5,5,0,0.5,0.5,1,Yes,4.5,5,3.65,0.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,2,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.71,4.71,4,5,5,0,0.5,0.5,1,Yes,4.5,5,3.15,0.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,2,1,1,Yes,Yes,Yes,Yes,3.5,3.5,0.71,3.33,3,4,2,0,-1.5,1.5,1,No,3.5,2,1.3,-1.5,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,2,1,1,Yes,Yes,Yes,Yes,2,2,0,2,2,2,2.6,0.89,0.6,0.6,0,No,2,2.6,1.25,0.6,Yes
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,2,1,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,1,0.9,0,Yes
+Sample2_Predictive_Maintenance_B,Data Ingestion,Data Collection,Raw Data Acquisition,6,1,0.8,Yes,Yes,Yes,Yes,3.83,4,1.47,3.82,1,5,2.25,0.5,-1.58,1.58,1.13,Yes,3.83,1.8,0.73,-2.03,
+Sample2_Predictive_Maintenance_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,6,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.55,4.52,4,5,1.8,0.45,-2.7,2.7,0.6,No,4.5,1.8,1,-2.7,
+Sample2_Predictive_Maintenance_B,Data Ingestion,Dataset Versioning,Version Control Implementation,6,1,1,Yes,Yes,Yes,Yes,3.67,4,1.03,3.83,2,5,2.6,0.55,-1.07,1.07,0.93,Yes,3.67,2.6,1.87,-1.07,
+Sample2_Predictive_Maintenance_B,Data Ingestion,Schema Validation,Schema Conformance Check,6,1,0.6,Yes,Yes,Yes,Yes,4.17,4,0.41,4.19,4,5,3,1,-1.17,1.17,0.33,No,4.17,1.8,0.8,-2.37,
+Sample2_Predictive_Maintenance_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,6,0.17,1,No,Yes,No,No,1,1,,1,1,1,1,0,,,,,0.17,1,0.53,0.83,
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Handle Missing Values,Missing Data Management,6,1,1,Yes,Yes,Yes,Yes,4.17,4,0.75,4.27,3,5,2.6,0.89,-1.57,1.57,0.67,No,4.17,2.6,1.47,-1.57,
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.7,4,5,4.2,1.3,-0.47,0.47,0.53,Yes,4.67,4.2,2.27,-0.47,
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,6,0.5,1,Yes,Yes,Yes,Yes,1.67,2,0.58,1.64,1,2,1,0,-0.67,0.67,0.67,Yes,0.83,1,0.87,0.17,
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,6,1,1,Yes,Yes,Yes,Yes,3.67,3.5,0.82,3.76,3,5,2.8,0.84,-0.87,0.87,0.8,No,3.67,2.8,1.67,-0.87,
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Data Splitting,Dataset Partitioning,6,1,1,Yes,Yes,Yes,Yes,3.5,4,1.38,3.6,1,5,4,0,0.5,0.5,1.2,Yes,3.5,4,2.07,0.5,
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Model Training,Training Process Implementation,6,1,1,Yes,Yes,Yes,Yes,4.33,4.5,0.82,4.42,3,5,5,0,0.67,0.67,0.8,Yes,4.33,5,1.87,0.67,
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,6,1,1,Yes,Yes,Yes,Yes,4.83,5,0.41,4.89,4,5,5,0,0.17,0.17,0.33,Yes,4.83,5,1.73,0.17,
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.67,4,5,5,0,0.33,0.33,0.53,Yes,4.67,5,2.27,0.33,
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,6,0.67,1,Yes,Yes,Yes,Yes,3.25,3.5,1.71,3.31,1,5,4.4,0.55,1.15,1.15,1.67,Yes,2.17,4.4,1.73,2.23,
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.68,4,5,5,0,0.33,0.33,0.53,Yes,4.67,5,1.93,0.33,
+Sample2_Predictive_Maintenance_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,6,1,1,Yes,Yes,Yes,Yes,4.5,5,0.84,4.48,3,5,5,0,0.5,0.5,0.8,Yes,4.5,5,1.67,0.5,
+Sample2_Predictive_Maintenance_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,6,1,1,Yes,Yes,Yes,Yes,4.67,5,0.52,4.67,4,5,3.6,0.55,-1.07,1.07,0.53,No,4.67,3.6,1.2,-1.07,
+Sample2_Predictive_Maintenance_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,6,1,1,Yes,Yes,Yes,Yes,4.17,4.5,0.98,4.28,3,5,3.8,0.45,-0.37,0.37,1,Yes,4.17,3.8,1.27,-0.37,
+Sample2_Predictive_Maintenance_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,6,0.33,1,No,Yes,No,No,1,1,0,1,1,1,1,0,,,,,0.33,1,0.33,0.67,
+Sample2_Predictive_Maintenance_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,6,1,1,Yes,Yes,Yes,Yes,4.5,4.5,0.55,4.57,4,5,5,0,0.5,0.5,0.6,Yes,4.5,5,1.67,0.5,
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Data Collection,Raw Data Acquisition,3,1,0.2,Yes,No,No,No,4.33,5,1.15,4.43,3,5,2,,,,,,4.33,0.4,0.4,-3.93,Yes
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,3,1,0.6,Yes,Yes,Yes,Yes,4,4,1,4.08,3,5,3,0,-1,1,1,Yes,4,1.8,1.8,-2.2,Yes
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Dataset Versioning,Version Control Implementation,3,1,0.8,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,1,0.8,0.8,-0.2,Yes
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Schema Validation,Schema Conformance Check,3,1,0.8,Yes,Yes,Yes,Yes,1.33,1,0.58,1.29,1,2,1,0,-0.33,0.33,0.67,Yes,1.33,0.8,0.8,-0.53,Yes
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,3,0,0.4,No,No,Yes,No,,,,,,,1,0,,,,,0,0.4,0.4,0.4,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Handle Missing Values,Missing Data Management,3,0.67,1,Yes,Yes,Yes,Yes,1,1,0,1,1,1,1,0,0,0,0,Yes,0.67,1,1,0.33,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,3,1,1,Yes,Yes,Yes,Yes,4.67,5,0.58,4.69,4,5,2.4,0.55,-2.27,2.27,0.67,No,4.67,2.4,2.4,-2.27,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,3,0.67,0.4,Yes,No,No,No,1,1,0,1,1,1,2,0,,,,,0.67,0.8,0.8,0.13,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,3,1,1,Yes,Yes,Yes,Yes,1.67,1,1.15,1.5,1,3,1,0,-0.67,0.67,1.33,Yes,1.67,1,1,-0.67,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Data Splitting,Dataset Partitioning,3,1,1,Yes,Yes,Yes,Yes,3.33,4,1.15,3.43,2,4,3,0,-0.33,0.33,1.33,Yes,3.33,3,3,-0.33,Yes
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Model Training,Training Process Implementation,3,1,1,Yes,Yes,Yes,Yes,3.33,3,0.58,3.38,3,4,3.8,0.45,0.47,0.47,0.67,Yes,3.33,3.8,3.8,0.47,Yes
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,3,1,1,Yes,Yes,Yes,Yes,5,5,0,5,5,5,4.8,0.45,-0.2,0.2,0,No,5,4.8,4.8,-0.2,Yes
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,3,1,1,Yes,Yes,Yes,Yes,4,5,1.73,4.14,2,5,5,0,1,1,2,Yes,4,5,5,1,Yes
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,3,1,1,Yes,Yes,Yes,Yes,4.33,4,0.58,4.38,4,5,4.2,0.45,-0.13,0.13,0.67,Yes,4.33,4.2,4.2,-0.13,Yes
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,3,1,1,Yes,Yes,Yes,Yes,3.33,4,2.08,3.33,1,5,5,0,1.67,1.67,2.33,Yes,3.33,5,5,1.67,Yes
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,3,1,1,Yes,Yes,Yes,Yes,4.67,5,0.58,4.71,4,5,4.6,0.55,-0.07,0.07,0.67,Yes,4.67,4.6,4.6,-0.07,Yes
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,3,1,0.8,Yes,Yes,Yes,Yes,4.67,5,0.58,4.71,4,5,3.5,0.58,-1.17,1.17,0.67,No,4.67,2.8,2.8,-1.87,Yes
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,3,1,1,Yes,Yes,Yes,Yes,3.33,3,1.53,3.36,2,5,3,0,-0.33,0.33,1.67,Yes,3.33,3,3,-0.33,Yes
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,3,1,0.8,Yes,Yes,Yes,Yes,1.33,1,0.58,1.29,1,2,1,0,-0.33,0.33,0.67,Yes,1.33,0.8,0.8,-0.53,Yes
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,3,1,1,Yes,Yes,Yes,Yes,4.67,5,0.58,4.71,4,5,4.6,0.55,-0.07,0.07,0.67,Yes,4.67,4.6,4.6,-0.07,Yes

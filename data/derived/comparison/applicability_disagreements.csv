@@ -1,0 +1,23 @@
+Project,Stage,Task,N_Experts,Expert_Applicable_Share,LLM_Applicable_Share,Who_Says_NA,Low_N
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Data Collection,9,1,0.2,LLM,
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Regularization Techniques,9,0.78,0.4,LLM,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Performance Metric Calculation,9,0.78,0,LLM,
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Interpretability Analysis,9,0.67,0,LLM,
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Streaming Data Handling,4,0.25,1,Experts,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Confusion Matrix Analysis,4,0,0.6,Experts,Yes
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Precision-Recall & ROC Curve,4,0,0.8,Experts,Yes
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Streaming Data Handling,6,0.17,1,Experts,
+Sample1_Predictive_Maintenance_A,Data Ingestion,Streaming Data Handling,7,0.43,0.8,Experts,
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Anonymization & Privacy,7,0.14,1,Experts,
+Sample1_Predictive_Maintenance_A,Model Evaluation,Bias and Fairness Testing,7,0.29,1,Experts,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Data Collection,17,1,0.2,LLM,
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Streaming Data Handling,17,0.06,0.8,Experts,
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Data Collection,15,1,0.4,LLM,
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Bias and Fairness Testing,15,0.33,1,Experts,
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Streaming Data Handling,8,0.38,1,Experts,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Confusion Matrix Analysis,8,0.25,0.8,Experts,
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Precision-Recall & ROC Curve,8,0.12,1,Experts,
+Sample2_Predictive_Maintenance_B,Data Ingestion,Streaming Data Handling,6,0.17,1,Experts,
+Sample2_Predictive_Maintenance_B,Model Evaluation,Bias and Fairness Testing,6,0.33,1,Experts,
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Data Collection,3,1,0.2,LLM,Yes
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Anonymization & Privacy,3,0.67,0.4,LLM,Yes

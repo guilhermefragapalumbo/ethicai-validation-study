@@ -1,0 +1,42 @@
+Side,Outcome,Project,N_raters_Before,N_raters_After,N_check_pairs,N_nonzero,Mean_Diff (After-Before),Median_Diff,Wilcoxon_W,p_value,Rank_biserial_r,Low_N_version
+Experts,"Quality (1-5, checks applicable in both versions)",Agriculture,9,15,14,11,0.6202032094889238,0.5470085470085471,8,0.02623123726318011,0.7575757575757576,
+Experts,"Quality (1-5, checks applicable in both versions)",Entertainment,4,8,17,17,0.6116946778711485,0.6666666666666667,16,0.004136342424267535,0.7908496732026143,Yes
+Experts,"Quality (1-5, checks applicable in both versions)",Autonomous Driving/Safety,6,2,19,15,-0.3263157894736842,-0.166666666666667,22,0.03060416198323487,-0.6333333333333333,Yes
+Experts,"Quality (1-5, checks applicable in both versions)",Industrial IoT,7,6,17,17,1.148319327731093,0.5000000000000004,10.5,0.001776898994541981,0.8627450980392157,
+Experts,"Quality (1-5, checks applicable in both versions)",Education,17,3,19,19,1.626006191950464,1.254901960784314,12,0.0008323919880098358,0.8736842105263158,Yes
+Experts,"Quality (1-5, checks applicable in both versions)",ALL 5 PROJECTS (pooled checks),,,86,79,0.7360139613388588,0.4219187675070029,611.5,2.20510424973716e-06,0.6129746835443038,
+Experts,Applicability share,Agriculture,9,15,20,16,0.05111111111111113,0.04444444444444448,26.5,0.03167972383722485,0.6102941176470589,
+Experts,Applicability share,Entertainment,4,8,20,10,0.0125,0,22.5,0.5994262792958636,0.1818181818181818,Yes
+Experts,Applicability share,Autonomous Driving/Safety,6,2,20,11,0.1866666666666667,0.08333333333333331,1,0.004057136032371292,0.9696969696969697,Yes
+Experts,Applicability share,Industrial IoT,7,6,20,10,0.04761904761904763,0,15,0.1993808620300923,0.4545454545454545,
+Experts,Applicability share,Education,17,3,20,16,0.02549019607843138,0.05882352941176472,32,0.05869289564974439,0.5294117647058824,Yes
+Experts,Applicability share,ALL 5 PROJECTS (pooled checks),,,100,63,0.06467740429505135,0,469,0.0002225187478052858,0.5347222222222222,
+Experts,Mean incl. 0 (secondary),Agriculture,9,15,20,20,0.458888888888889,0.1666666666666667,46,0.026641845703125,0.5619047619047619,
+Experts,Mean incl. 0 (secondary),Entertainment,4,8,20,19,0.51875,0.4375,22.5,0.003451499145925124,0.7631578947368421,Yes
+Experts,Mean incl. 0 (secondary),Autonomous Driving/Safety,6,2,20,16,0.09833333333333327,0,56,0.5340354682747204,0.1764705882352941,Yes
+Experts,Mean incl. 0 (secondary),Industrial IoT,7,6,20,20,1.047619047619048,0.6071428571428571,35.5,0.009463314958374987,0.6619047619047619,
+Experts,Mean incl. 0 (secondary),Education,17,3,20,20,1.572549019607843,0.9901960784313728,16,0.0008899536071042575,0.8476190476190476,Yes
+Experts,Mean incl. 0 (secondary),ALL 5 PROJECTS (pooled checks),,,100,95,0.7392280578898225,0.3835784313725488,796.5,3.654357107298337e-08,0.6506578947368421,
+Platform,"Quality (1-5, checks applicable in both versions)",Agriculture,5,5,10,5,-0.105,0,6,0.8125,-0.2,
+Platform,"Quality (1-5, checks applicable in both versions)",Entertainment,5,5,20,10,0.4624999999999999,0,8,0.04614014707290848,0.7090909090909091,
+Platform,"Quality (1-5, checks applicable in both versions)",Autonomous Driving/Safety,5,5,20,5,0.09,0,4,0.34523107177184,0.4666666666666667,
+Platform,"Quality (1-5, checks applicable in both versions)",Industrial IoT,5,5,20,13,0.8525,0.1000000000000001,14.5,0.02997397358655584,0.6813186813186813,
+Platform,"Quality (1-5, checks applicable in both versions)",Education,5,5,17,11,1.445098039215686,1.4,3,0.007585916360355196,0.9090909090909091,
+Platform,"Quality (1-5, checks applicable in both versions)",ALL 5 PROJECTS (pooled checks),,,87,44,0.5932950191570882,0,187,0.0003233239091934698,0.6222222222222222,
+Platform,Applicability share,Agriculture,5,5,20,8,0.15,0,5,0.06497778197606971,0.7222222222222222,
+Platform,Applicability share,Entertainment,5,5,20,5,0.03,0,2.5,0.1572992070502852,0.6666666666666666,
+Platform,Applicability share,Autonomous Driving/Safety,5,5,20,2,0,0,1.5,1,0,
+Platform,Applicability share,Industrial IoT,5,5,20,5,0.02,0,6,0.6802795473344503,0.2,
+Platform,Applicability share,Education,5,5,20,6,-0.02,0,9,0.7511602484004583,-0.1428571428571428,
+Platform,Applicability share,ALL 5 PROJECTS (pooled checks),,,100,26,0.036,0,116.5,0.1276335574116452,0.3361823361823362,
+Platform,Mean incl. 0 (secondary),Agriculture,5,5,20,12,0.2999999999999999,0,28,0.3861693776753904,0.282051282051282,
+Platform,Mean incl. 0 (secondary),Entertainment,5,5,20,14,0.5099999999999999,0.2,18.5,0.03220968567371042,0.6476190476190476,
+Platform,Mean incl. 0 (secondary),Autonomous Driving/Safety,5,5,20,7,0.09000000000000001,0,8.5,0.3516806827985527,0.3928571428571428,
+Platform,Mean incl. 0 (secondary),Industrial IoT,5,5,20,15,0.8400000000000002,0.2000000000000001,27.5,0.06474809213434932,0.5416666666666666,
+Platform,Mean incl. 0 (secondary),Education,5,5,20,14,1.15,0.1,14,0.01562796024773389,0.7333333333333333,
+Platform,Mean incl. 0 (secondary),ALL 5 PROJECTS (pooled checks),,,100,62,0.5780000000000001,0,441,0.0001715390469680984,0.5483870967741935,
+,,,,,,,,,,,,
+"Unit = check (paired by check within a project): After value minus Before value. Wilcoxon signed-rank, two-sided, zero differences dropped (n_nonzero).",,,,,,,,,,,,
+Quality: only checks judged applicable (majority) in BOTH versions. Experts: mean of 1-5 ratings; platform: mean of per-run artefact scores 1-5 (max over files).,,,,,,,,,,,,
+"Applicability share: share of raters (experts) or runs (platform) scoring 1-5. Rank-biserial r: effect size, +1 = all checks improve.",,,,,,,,,,,,
+"Low_N_version: Before or After version scored by fewer than 5 experts (Entertainment Before 4, Autonomous Driving After 2, Education After 3): interpret per-project expert results with caution.",,,,,,,,,,,,

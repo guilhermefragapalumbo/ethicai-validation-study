@@ -1,0 +1,4 @@
+# Keep every published file byte-for-byte identical on all platforms,
+# so that checksums.sha256 verifies after a clone (no line-ending conversion).
+* -text
+*.xlsx binary

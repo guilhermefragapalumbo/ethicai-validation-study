@@ -1,0 +1,11 @@
+Project,N_Evaluators,N_Tasks,Applicable_Tasks,Applicability_Rate,Quality_Mean,Quality_Conf_Weighted_Mean,Between_Evaluator_SD,Mean_Confidence,Mean_incl_0,Quality: Data Ingestion,Quality: Data Preprocessing,Quality: Model Training & Tuning,Quality: Model Evaluation,Applicability: Data Ingestion,Applicability: Data Preprocessing,Applicability: Model Training & Tuning,Applicability: Model Evaluation,Low_N
+Sample1_Crop_Yield_Prediction_A,9,20,14,0.67,1.67,1.66,0.34,4.64,1.14,1.85,2.2,1.4,1.14,0.76,0.64,0.82,0.47,
+Sample1_Movie_Recommendation_System_A,4,20,17,0.81,1.61,1.58,0.47,3.55,1.32,2.04,1.5,1.5,1.42,0.75,0.9,1,0.6,Yes
+Sample1_Pedestrian_Detection_Safety_System_A,6,20,19,0.79,3.33,3.33,0.94,4.33,2.78,3.59,3.5,2.8,3.47,0.77,0.79,0.73,0.87,
+Sample1_Predictive_Maintenance_A,7,20,17,0.84,3.07,3.14,0.52,4.15,2.55,3.79,3.07,2.87,2.61,0.89,0.77,0.89,0.8,
+Sample1_Student_Grade_Prediction_A,17,20,19,0.89,1.58,1.59,0.24,4.35,1.44,1.97,1.56,1.38,1.51,0.76,0.93,0.94,0.93,
+Sample2_Crop_Yield_Prediction_B,15,20,14,0.72,2.29,2.29,0.39,4.33,1.6,2.19,2.41,2.28,2.3,0.77,0.65,0.91,0.56,
+Sample2_Movie_Recommendation_System_B,8,20,17,0.82,2.22,2.19,0.42,4.1,1.84,2.66,2.51,1.77,1.92,0.85,0.88,1,0.57,
+Sample2_Pedestrian_Detection_Safety_System_B,2,20,20,0.97,2.92,2.96,0.22,3.25,2.88,2.6,3.2,2.8,3.1,1,0.9,1,1,Yes
+Sample2_Predictive_Maintenance_B,6,20,18,0.88,4.08,4.13,0.38,4.28,3.6,4.04,3.53,4.35,4.46,0.83,0.9,0.93,0.87,
+Sample2_Student_Grade_Prediction_B,3,20,19,0.92,3.21,3.23,0.72,4.53,3.02,2.67,2.33,4,3.73,0.8,0.87,1,1,Yes

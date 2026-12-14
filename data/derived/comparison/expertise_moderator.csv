@@ -1,0 +1,10 @@
+Profile variable,Split,Agreement measure,N high,Mean high,N low,Mean low,Mann-Whitney p (high vs low),N known,Spearman rho (variable vs measure),Spearman p,N profile missing
+Ethics familiarity,>= 4 vs < 4,Quality MAE vs platform,4,0.7201008668476352,19,0.7384798255094994,0.9068322981366461,23,0.07032579932049031,0.7498347217615267,15
+Ethics familiarity,>= 4 vs < 4,Applicability agreement with platform,4,0.8500000000000001,19,0.8202452233823425,0.8031158897786783,23,0.1141315152192931,0.6040877728453636,15
+MLOps familiarity,>= 4 vs < 4,Quality MAE vs platform,6,0.7452665585982118,18,0.7082007282318926,0.721120984278879,24,0.297007286622643,0.1587178439657241,14
+MLOps familiarity,>= 4 vs < 4,Applicability agreement with platform,6,0.8479166666666668,18,0.8081755135702503,0.585874035181096,24,0.07433231431439415,0.7299509772387374,14
+Years of ML/AI experience,>= 3 vs < 3,Quality MAE vs platform,11,0.8594516664944795,13,0.6010345581945531,0.04258279751501112,24,0.4328941026484834,0.03460571140518044,14
+Years of ML/AI experience,>= 3 vs < 3,Applicability agreement with platform,11,0.7914044289044289,13,0.816923076923077,0.6358714889732154,24,-0.0961648891237675,0.6548760012689433,14
+,,,,,,,,,,,
+Unit = evaluator. Quality MAE = mean |evaluator 1-5 score - platform quality| on checks the platform judges applicable; applicability agreement = share of the evaluator's checks where their applicable/N/A verdict matches the platform's.,,,,,,,,,,,
+"Exploratory only: small groups, many empty profiles, self-reported familiarity.",,,,,,,,,,,

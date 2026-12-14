@@ -1,0 +1,201 @@
+Project,Stage,Task,Subtask,Task_Avg_Score,Std_Dev,Run 1,Run 2,Run 3,Run 4,Run 5
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Data Collection,Raw Data Acquisition,0.2,0.45,0,0,0,0,1
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,0.8,0.45,1,1,1,0,1
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Dataset Versioning,Version Control Implementation,0.8,0.45,1,0,1,1,1
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Schema Validation,Schema Conformance Check,1,0,1,1,1,1,1
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.4,0.55,0,0,1,0,1
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Handle Missing Values,Missing Data Management,5,0,5,5,5,5,5
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,0,0,0,0,0,0,0
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.2,0.45,0,1,0,0,0
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,2,0,2,2,2,2,2
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,Data Splitting,Dataset Partitioning,3,0,3,3,3,3,3
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Model Training,Training Process Implementation,5,0,5,5,5,5,5
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,1,0,1,1,1,1,1
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,1,0,1,1,1,1,1
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,0.4,0.55,0,0,1,0,1
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,1,0,1,1,1,1,1
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,0,0,0,0,0,0,0
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,0,0,0,0,0,0,0
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,0,0,0,0,0,0,0
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0,0,0,0,0,0,0
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0,0,0,0,0,0,0
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Data Collection,Raw Data Acquisition,0.6,0.15,0.67,0.33,0.67,0.67,0.67
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,0.87,0.18,1,1,0.67,1,0.67
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Dataset Versioning,Version Control Implementation,0.67,0.24,0.67,0.67,1,0.33,0.67
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Schema Validation,Schema Conformance Check,0.87,0.18,1,1,0.67,1,0.67
+Sample1_Movie_Recommendation_System_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.67,0.24,0.67,0.67,1,0.67,0.33
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Handle Missing Values,Missing Data Management,0.6,0.43,0,1,0.33,0.67,1
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,0.4,0.15,0.33,0.33,0.33,0.33,0.67
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.67,0,0.67,0.67,0.67,0.67,0.67
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,0.93,0.37,0.67,1.33,0.67,0.67,1.33
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,Data Splitting,Dataset Partitioning,1,0,1,1,1,1,1
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Model Training,Training Process Implementation,1.67,0,1.67,1.67,1.67,1.67,1.67
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,0.53,0.18,0.67,0.33,0.67,0.67,0.33
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,0.53,0.3,0.67,0,0.67,0.67,0.67
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,0.2,0.18,0,0,0.33,0.33,0.33
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,0.27,0.15,0.33,0,0.33,0.33,0.33
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Movie_Recommendation_System_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Data Collection,Raw Data Acquisition,0.15,0.14,0.25,0.25,0,0.25,0
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1.6,0.58,0.75,1.5,2,1.5,2.25
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Dataset Versioning,Version Control Implementation,2,0.47,2.5,1.5,2.25,1.5,2.25
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Schema Validation,Schema Conformance Check,0.55,0.11,0.75,0.5,0.5,0.5,0.5
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.4,0.22,0.5,0.25,0.75,0.25,0.25
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Handle Missing Values,Missing Data Management,0.35,0.29,0.75,0.5,0,0.25,0.25
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,1.65,0.14,1.75,1.75,1.5,1.5,1.75
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.75,0,0.75,0.75,0.75,0.75,0.75
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1.35,0.14,1.25,1.5,1.25,1.5,1.25
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,Data Splitting,Dataset Partitioning,1.8,0.33,2,2,1.75,1.25,2
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Model Training,Training Process Implementation,1.6,0.14,1.5,1.5,1.75,1.5,1.75
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,0.65,0.14,0.75,0.5,0.75,0.5,0.75
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,0.95,0.27,1,0.5,1.25,1,1
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,2.7,0.11,2.75,2.75,2.75,2.5,2.75
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,0.55,0.21,0.5,0.5,0.75,0.25,0.75
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,2.4,0.22,2.5,2.5,2.5,2,2.5
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,1.75,0,1.75,1.75,1.75,1.75,1.75
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,1,0,1,1,1,1,1
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.9,0.49,1.25,1.25,0.5,0.25,1.25
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0.75,0,0.75,0.75,0.75,0.75,0.75
+Sample1_Predictive_Maintenance_A,Data Ingestion,Data Collection,Raw Data Acquisition,1.33,0.33,1.33,1,1.67,1.67,1
+Sample1_Predictive_Maintenance_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1.4,0.76,0.67,1.33,1,2.67,1.33
+Sample1_Predictive_Maintenance_A,Data Ingestion,Dataset Versioning,Version Control Implementation,1.13,0.3,0.67,1.33,1.33,1.33,1
+Sample1_Predictive_Maintenance_A,Data Ingestion,Schema Validation,Schema Conformance Check,0.93,0.64,1.33,1.67,1,0.67,0
+Sample1_Predictive_Maintenance_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.47,0.38,0.33,0,1,0.33,0.67
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Handle Missing Values,Missing Data Management,0.93,0.8,0.67,0.67,0.67,2.33,0.33
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,2,0.78,2.67,2,2.33,0.67,2.33
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.67,0.24,0.33,0.67,0.67,1,0.67
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1.6,0.28,1.33,1.33,1.67,2,1.67
+Sample1_Predictive_Maintenance_A,Data Preprocessing,Data Splitting,Dataset Partitioning,2.47,0.45,2.67,1.67,2.67,2.67,2.67
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Model Training,Training Process Implementation,1.8,0.18,2,1.67,1.67,2,1.67
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,0.4,0.15,0.67,0.33,0.33,0.33,0.33
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,2.13,0.3,2.33,2.33,1.67,2.33,2
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,1.53,0.18,1.67,1.67,1.33,1.67,1.33
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,0.4,0.28,0.67,0.67,0,0.33,0.33
+Sample1_Predictive_Maintenance_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,1.67,0,1.67,1.67,1.67,1.67,1.67
+Sample1_Predictive_Maintenance_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Predictive_Maintenance_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,0.67,0,0.67,0.67,0.67,0.67,0.67
+Sample1_Predictive_Maintenance_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample1_Predictive_Maintenance_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0.2,0.18,0,0.33,0.33,0,0.33
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Data Collection,Raw Data Acquisition,0.4,0.89,2,0,0,0,0
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Metadata Management,Metadata Storage and Tracking,0.8,0.45,1,1,0,1,1
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Dataset Versioning,Version Control Implementation,0.8,0.45,1,1,0,1,1
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Schema Validation,Schema Conformance Check,0.8,0.45,1,1,0,1,1
+Sample1_Student_Grade_Prediction_A,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.8,0.45,1,1,0,1,1
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Handle Missing Values,Missing Data Management,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,1,1,0,2,0,1,2
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,Data Splitting,Dataset Partitioning,3,0,3,3,3,3,3
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Model Training,Training Process Implementation,5,0,5,5,5,5,5
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Cross-validation,Model Generalization Testing,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,0.8,0.84,1,1,0,2,0
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,Explainability Features,Model Interpretability Tools,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,5,0,5,5,5,5,5
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,1,0,1,1,1,1,1
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.6,0.55,0,0,1,1,1
+Sample1_Student_Grade_Prediction_A,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,1,0,1,1,1,1,1
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Data Collection,Raw Data Acquisition,0.8,1.1,0,0,0,2,2
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1,0.71,1,0,1,1,2
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Dataset Versioning,Version Control Implementation,1,0,1,1,1,1,1
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Schema Validation,Schema Conformance Check,1,0,1,1,1,1,1
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.4,0.55,0,0,0,1,1
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Handle Missing Values,Missing Data Management,2.8,0.84,4,3,2,3,2
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,0,0,0,0,0,0,0
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.2,0.45,0,0,1,0,0
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1.2,0.84,2,1,0,2,1
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,Data Splitting,Dataset Partitioning,3,0,3,3,3,3,3
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Model Training,Training Process Implementation,3.6,0.55,4,3,3,4,4
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,1,0,1,1,1,1,1
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,3.8,0.45,3,4,4,4,4
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,0.6,0.55,0,1,0,1,1
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,0.8,0.45,1,1,1,1,0
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,4.8,0.45,5,5,5,4,5
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,0,0,0,0,0,0,0
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,0,0,0,0,0,0,0
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,1,0,1,1,1,1,1
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0.8,0.45,0,1,1,1,1
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Data Collection,Raw Data Acquisition,0.6,0.15,0.67,0.67,0.67,0.67,0.33
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1.67,0.47,1.67,1.67,1,1.67,2.33
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Dataset Versioning,Version Control Implementation,0.67,0.24,0.33,1,0.67,0.67,0.67
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Schema Validation,Schema Conformance Check,1.73,0.28,2,2,1.67,1.67,1.33
+Sample2_Movie_Recommendation_System_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.8,0.3,1,0.67,1,0.33,1
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Handle Missing Values,Missing Data Management,1.73,0.15,2,1.67,1.67,1.67,1.67
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,0.47,0.18,0.67,0.33,0.33,0.33,0.67
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,2.4,0.28,2.67,2.67,2.33,2.33,2
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1.73,0.28,2,1.33,1.67,2,1.67
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,Data Splitting,Dataset Partitioning,1.33,0,1.33,1.33,1.33,1.33,1.33
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Model Training,Training Process Implementation,1.67,0,1.67,1.67,1.67,1.67,1.67
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,0.4,0.15,0.33,0.67,0.33,0.33,0.33
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,0.27,0.15,0.33,0,0.33,0.33,0.33
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,1.07,0.37,0.67,1.33,0.67,1.33,1.33
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,0.33,0.24,0.33,0.67,0,0.33,0.33
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,0.47,0.18,0.33,0.67,0.33,0.33,0.67
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.6,0.28,0.33,0.67,0.33,1,0.67
+Sample2_Movie_Recommendation_System_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0.47,0.18,0.33,0.67,0.33,0.33,0.67
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Data Collection,Raw Data Acquisition,0.2,0.11,0.25,0.25,0,0.25,0.25
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1.8,0.67,2.25,2.25,0.75,1.5,2.25
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Dataset Versioning,Version Control Implementation,1.8,0.62,2.25,1.75,0.75,2.25,2
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Schema Validation,Schema Conformance Check,1.1,0.22,1.25,1.25,0.75,1.25,1
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.5,0.18,0.75,0.5,0.5,0.5,0.25
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Handle Missing Values,Missing Data Management,0.25,0.25,0.25,0.5,0,0,0.5
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,1.35,0.22,1.5,1.25,1.5,1,1.5
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.6,0.29,0.5,1,0.75,0.5,0.25
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1.05,0.48,1.25,0.25,1.5,1.25,1
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,Data Splitting,Dataset Partitioning,1.7,0.41,2,2,2,1.25,1.25
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Model Training,Training Process Implementation,1.9,0.14,1.75,1.75,2,2,2
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,0.7,0.11,0.5,0.75,0.75,0.75,0.75
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,0.95,0.27,0.5,1.25,1,1,1
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,2.75,0,2.75,2.75,2.75,2.75,2.75
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,0.75,0,0.75,0.75,0.75,0.75,0.75
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,3.65,0.22,3.5,3.5,3.75,3.5,4
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,3.15,0.22,3.25,3.25,3.25,3.25,2.75
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,1.3,0.21,1.25,1.5,1.5,1,1.25
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,1.25,0.59,1.25,1.5,1.75,0.25,1.5
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,0.9,0.22,1,0.5,1,1,1
+Sample2_Predictive_Maintenance_B,Data Ingestion,Data Collection,Raw Data Acquisition,0.73,0.49,1.33,1,0,0.67,0.67
+Sample2_Predictive_Maintenance_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1,0.47,1.33,0.67,0.33,1.33,1.33
+Sample2_Predictive_Maintenance_B,Data Ingestion,Dataset Versioning,Version Control Implementation,1.87,0.18,2,2,1.67,1.67,2
+Sample2_Predictive_Maintenance_B,Data Ingestion,Schema Validation,Schema Conformance Check,0.8,0.96,0,0.67,0,1,2.33
+Sample2_Predictive_Maintenance_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.53,0.18,0.67,0.67,0.67,0.33,0.33
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Handle Missing Values,Missing Data Management,1.47,0.45,0.67,1.67,1.67,1.67,1.67
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,2.27,0.72,2.67,1,2.67,2.67,2.33
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.87,0.3,1,1,1,0.33,1
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1.67,0.82,2,0.67,2.67,1,2
+Sample2_Predictive_Maintenance_B,Data Preprocessing,Data Splitting,Dataset Partitioning,2.07,0.28,2,2.33,2,2.33,1.67
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Model Training,Training Process Implementation,1.87,0.18,2,2,1.67,1.67,2
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,1.73,0.15,1.67,1.67,2,1.67,1.67
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,2.27,0.15,2.33,2,2.33,2.33,2.33
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,1.73,0.28,1.67,2,2,1.33,1.67
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,1.93,0.15,2,2,2,1.67,2
+Sample2_Predictive_Maintenance_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,1.67,0,1.67,1.67,1.67,1.67,1.67
+Sample2_Predictive_Maintenance_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,1.2,0.18,1.33,1,1.33,1,1.33
+Sample2_Predictive_Maintenance_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,1.27,0.15,1.33,1.33,1.33,1.33,1
+Sample2_Predictive_Maintenance_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.33,0,0.33,0.33,0.33,0.33,0.33
+Sample2_Predictive_Maintenance_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,1.67,0,1.67,1.67,1.67,1.67,1.67
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Data Collection,Raw Data Acquisition,0.4,0.89,0,2,0,0,0
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Metadata Management,Metadata Storage and Tracking,1.8,1.64,3,0,3,0,3
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Dataset Versioning,Version Control Implementation,0.8,0.45,1,1,1,0,1
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Schema Validation,Schema Conformance Check,0.8,0.45,1,1,0,1,1
+Sample2_Student_Grade_Prediction_B,Data Ingestion,Streaming Data Handling,Real-Time Data Ingestion,0.4,0.55,0,0,1,0,1
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Handle Missing Values,Missing Data Management,1,0,1,1,1,1,1
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Handling Imbalanced Data,Class Balance Techniques,2.4,0.55,3,2,2,3,2
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Anonymization & Privacy,Sensitive Data Masking,0.8,1.1,0,0,0,2,2
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Data Quality Checks,Consistency and Integrity Checks,1,0,1,1,1,1,1
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,Data Splitting,Dataset Partitioning,3,0,3,3,3,3,3
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Model Training,Training Process Implementation,3.8,0.45,4,4,4,4,3
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Hyperparameter Optimization,Automated Hyperparameter Tuning,4.8,0.45,5,5,4,5,5
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Cross-validation,Model Generalization Testing,5,0,5,5,5,5,5
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Regularization Techniques,Overfitting Prevention Methods,4.2,0.45,4,4,4,4,5
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,Explainability Features,Model Interpretability Tools,5,0,5,5,5,5,5
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Performance Metric Calculation,Evaluation Metric Computation,4.6,0.55,5,5,5,4,4
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Confusion Matrix Analysis,Classification Error Analysis,2.8,1.64,0,4,4,3,3
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Precision-Recall & ROC Curve,Precision-Recall & ROC Evaluation,3,0,3,3,3,3,3
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Bias and Fairness Testing,Bias Detection & Mitigation,0.8,0.45,1,1,1,1,0
+Sample2_Student_Grade_Prediction_B,Model Evaluation,Interpretability Analysis,Model Explainability Implementation,4.6,0.55,5,5,5,4,4

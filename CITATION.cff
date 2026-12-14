@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: dataset
+title: "Can an LLM Judge AI Ethics Compliance? An Empirical Validation Against Human Expert Assessment: data and reproducibility package"
+abstract: >-
+  Research data for the validation of EthicAI, an LLM-based platform that scores
+  machine-learning codebases against 20 ethics-related compliance checks in four
+  lifecycle stages. Contains the platform scores (5 runs per artefact, GPT-5.5),
+  the anonymised scores of 38 blinded human evaluators (77 artefact evaluations)
+  for 10 artefacts (5 Python ML projects, Before and After versions), the
+  artefacts, the evaluation materials, the original analysis spreadsheets, and
+  scripts that recompute the reported statistics from the raw data.
+authors:
+  - family-names: Palumbo
+    given-names: Guilherme
+    affiliation: "CIICESI, ESTG, Instituto Politécnico do Porto, Felgueiras, Portugal"
+    orcid: "https://orcid.org/0000-0001-6633-3033"
+    email: gfp@estg.ipp.pt
+  - family-names: Carneiro
+    given-names: Davide
+    affiliation: "INESC TEC: Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência, Porto, Portugal"
+    orcid: "https://orcid.org/0000-0002-6650-0388"
+  - family-names: Alves
+    given-names: Victor
+    affiliation: "ALGORITMI Research Centre / LASI, University of Minho, Braga, Portugal"
+    orcid: "https://orcid.org/0000-0003-1819-7051"
+contact:
+  - family-names: Palumbo
+    given-names: Guilherme
+    email: gfp@estg.ipp.pt
+version: 1.0.0
+date-released: 2026-12-14
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/guilhermefragapalumbo/ethicai-validation-study"
+keywords:
+  - AI ethics
+  - compliance checking
+  - large language models
+  - MLOps
+  - human evaluation
+  - inter-rater reliability
+  - observability
+references:
+  - type: article
+    title: "Can an LLM Judge AI Ethics Compliance? An Empirical Validation Against Human Expert Assessment"
+    authors:
+    - family-names: Palumbo
+      given-names: Guilherme
+      affiliation: "CIICESI, ESTG, Instituto Politécnico do Porto, Felgueiras, Portugal"
+      orcid: "https://orcid.org/0000-0001-6633-3033"
+      email: gfp@estg.ipp.pt
+    - family-names: Carneiro
+      given-names: Davide
+      affiliation: "INESC TEC: Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência, Porto, Portugal"
+      orcid: "https://orcid.org/0000-0002-6650-0388"
+    - family-names: Alves
+      given-names: Victor
+      affiliation: "ALGORITMI Research Centre / LASI, University of Minho, Braga, Portugal"
+      orcid: "https://orcid.org/0000-0003-1819-7051"
+  - type: software
+    title: "Framework for AI Ethical Compliance Metrics"
+    authors:
+      - family-names: Palumbo
+        given-names: Guilherme
+        affiliation: "CIICESI, ESTG, Instituto Politécnico do Porto, Felgueiras, Portugal"
+        orcid: "https://orcid.org/0000-0001-6633-3033"
+        email: gfp@estg.ipp.pt
+      - family-names: Carneiro
+        given-names: Davide
+        affiliation: "INESC TEC: Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência, Porto, Portugal"
+        orcid: "https://orcid.org/0000-0002-6650-0388"
+      - family-names: Alves
+        given-names: Victor
+        affiliation: "ALGORITMI Research Centre / LASI, University of Minho, Braga, Portugal"
+        orcid: "https://orcid.org/0000-0003-1819-7051"
+    repository-code: "https://github.com/guilhermefragapalumbo/code-analysis-metrics"

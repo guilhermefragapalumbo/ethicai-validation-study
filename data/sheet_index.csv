@@ -1,0 +1,31 @@
+csv_file,source_workbook,source_sheet,rows,columns
+data/raw/platform_scores.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Scores,1001,11
+data/derived/platform/project_task_averages.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Project Task Averages,201,11
+data/derived/platform/project_stage_averages.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Project Stage Averages,41,10
+data/derived/platform/two_part_task.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Two-Part Task,201,16
+data/derived/platform/two_part_stage.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Two-Part Stage,41,8
+data/derived/platform/two_part_project.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Two-Part Project,11,15
+data/derived/platform/notes.csv,EthicAI_Scan_Results_10projects_5runs.xlsx,Notes,21,2
+data/raw/evaluator_scores.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Scores,1541,15
+data/derived/evaluators/project_task_averages.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Project Task Averages,201,36
+data/derived/evaluators/project_stage_averages.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Project Stage Averages,41,12
+data/derived/evaluators/project_summary.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Project Summary,11,19
+data/derived/evaluators/agreement.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Agreement,13,13
+data/derived/evaluators/evaluator_consistency.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Evaluator Consistency,41,8
+data/derived/evaluators/leave_one_out.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Leave-One-Out,11,12
+data/evaluators_profile.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Evaluators,39,12
+data/derived/evaluators/eval_columns.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Eval Columns,78,3
+data/derived/evaluators/notes.csv,Expert_Evaluation_Analysis_anonymised.xlsx,Notes,22,2
+data/derived/comparison/overall.csv,LLM_vs_Expert_Comparison.xlsx,Overall,16,20
+data/derived/comparison/project_comparison.csv,LLM_vs_Expert_Comparison.xlsx,Project Comparison,11,22
+data/derived/comparison/stage_comparison.csv,LLM_vs_Expert_Comparison.xlsx,Stage Comparison,41,13
+data/derived/comparison/task_comparison.csv,LLM_vs_Expert_Comparison.xlsx,Task Comparison,201,28
+data/derived/comparison/applicability_disagreements.csv,LLM_vs_Expert_Comparison.xlsx,Applicability Disagreements,23,8
+data/derived/comparison/sq3_before_after.csv,LLM_vs_Expert_Comparison.xlsx,RQ3 Before-After,42,13
+data/derived/comparison/sq3_models.csv,LLM_vs_Expert_Comparison.xlsx,RQ3 Models,33,10
+data/derived/comparison/sq3_concordance.csv,LLM_vs_Expert_Comparison.xlsx,RQ3 Concordance,10,11
+data/derived/comparison/sq4_consistency.csv,LLM_vs_Expert_Comparison.xlsx,RQ4 Consistency,21,10
+data/derived/comparison/confidence_subgroups.csv,LLM_vs_Expert_Comparison.xlsx,Confidence Subgroups,7,12
+data/derived/comparison/expertise_moderator.csv,LLM_vs_Expert_Comparison.xlsx,Expertise Moderator,10,12
+data/derived/comparison/pooled_checks.csv,LLM_vs_Expert_Comparison.xlsx,Pooled Checks,23,10
+data/derived/comparison/notes.csv,LLM_vs_Expert_Comparison.xlsx,Notes,15,2

@@ -1,0 +1,39 @@
+Evaluator_ID,Team_Size,Role_Group,Years_Exp_Band,Degree_Level,MLOps_Familiarity (1-5),Ethics_Familiarity (1-5),Mean_Familiarity,N_Projects,Mean_Score_Given,Mean_Confidence_Given,Profile_Empty
+EV-01,,Student,1-2,BSc,1,1,1,1,1.2,3.55,
+EV-02,1,Industry practitioner,1-2,BSc,3,2,2.5,1,1.3,4.35,
+EV-03,1,Industry practitioner,1-2,BSc,3,4,3.5,2,1.48,4.4,
+EV-04,1,Student,3-5,BSc,4,2,3,1,2.35,3.55,
+EV-05,1,Student,1-2,BSc,3,2,2.5,1,2.05,3.05,
+EV-06,1,Student,1-2,BSc,1,2,1.5,2,1.68,3.67,
+EV-07,3,Not reported,,,,,,2,1.48,4.55,Yes
+EV-08,2,Not reported,3-5,BSc,,,,2,0.82,3.88,
+EV-09,,Not reported,,,,,,2,1.75,3.92,Yes
+EV-10,4,Not reported,,,,,,2,3.8,4.92,Yes
+EV-11,1,Researcher/academic,3-5,PhD (in progress),4,3,3.5,4,2.56,4.2,
+EV-12,1,Not reported,,,,,,2,3.42,4.15,Yes
+EV-13,2,Not reported,,,,,,2,2,4.97,Yes
+EV-14,1,Student,3-5,BSc,3,4,3.5,2,3.08,4.83,
+EV-15,1,Researcher/academic,>5,MSc,3,3,3,2,3.1,4.46,
+EV-16,3,Not reported,,BSc,,,,2,1.35,4.85,
+EV-17,1,Student,,,1,2,1.5,1,2.11,3.84,
+EV-18,1,Not reported,,,,,,2,1.98,4.97,Yes
+EV-19,2,Student,3-5,BSc,4,3,3.5,2,1.45,4.78,
+EV-20,1,Not reported,,,,,,2,1.62,4.35,Yes
+EV-21,2,Not reported,,,,,,2,1.3,4.2,Yes
+EV-22,1,Industry practitioner,1-2,BSc,3,2,2.5,1,2.05,3.85,
+EV-23,3,Not reported,,,,,,2,1.73,4.72,Yes
+EV-24,1,Industry practitioner,<1,BSc,1,1,1,1,1.15,4.95,
+EV-25,1,Researcher/academic,1-2,MSc,3,3,3,2,1.77,2.58,
+EV-26,,Industry practitioner,1-2,BSc,1,1,1,1,1.15,2.25,
+EV-27,,Not reported,,,,,,2,1.6,4.1,Yes
+EV-28,1,Researcher/academic,>5,PhD,4,4,4,2,1.18,4.9,
+EV-29,,Not reported,,,,,,2,1.98,3.8,Yes
+EV-30,1,Student,3-5,BSc,3,3,3,2,1.05,4.75,
+EV-31,1,Student,1-2,BSc,2,,2,1,1.35,4.6,
+EV-32,,Student,<1,BSc,2,3,2.5,2,1.62,4.05,
+EV-33,,Not reported,,,,,,1,2.3,4.1,Yes
+EV-34,1,Researcher/academic,3-5,MSc,4,4,4,2,2.6,3.68,
+EV-35,1,Researcher/academic,3-5,BSc,2,2,2,2,1.55,4.05,
+EV-36,1,Industry practitioner,1-2,BSc,3,2,2.5,10,2.14,4.46,
+EV-37,1,Student,1-2,BSc,3,1,2,1,1.35,3.4,
+EV-38,1,Researcher/academic,>5,PhD,4,1,2.5,4,2.3,4.56,

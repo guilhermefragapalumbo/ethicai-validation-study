@@ -1,0 +1,43 @@
+{
+  "title": "Can an LLM Judge AI Ethics Compliance? An Empirical Validation Against Human Expert Assessment: data and reproducibility package",
+  "upload_type": "dataset",
+  "description": "<p>Data, materials and reproducibility package for the article <em>Can an LLM Judge AI Ethics Compliance? An Empirical Validation Against Human Expert Assessment</em>.</p><p>Research data for the validation of EthicAI, an LLM-based platform that scores machine-learning codebases against 20 ethics-related compliance checks in four lifecycle stages (Data Ingestion, Data Preprocessing, Model Training &amp; Tuning, Model Evaluation).</p><p>Contents: platform scores (10 artefacts x 5 runs x 20 checks, model GPT-5.5); anonymised scores and confidence ratings of 38 blinded human evaluators (77 artefact evaluations from 44 workbooks); the 10 artefacts (5 Python ML projects, Before and After versions); the rubric, confidence scale, profile form and blank evaluator workbooks; the original analysis spreadsheets; and Python scripts that recompute the reported statistics from the raw data and compare them with the published values.</p><p>Corresponding author: Guilherme Palumbo (gfp@estg.ipp.pt).</p>",
+  "creators": [
+    {
+      "name": "Palumbo, Guilherme",
+      "affiliation": "CIICESI, ESTG, Instituto Politécnico do Porto, Felgueiras, Portugal",
+      "orcid": "0000-0001-6633-3033"
+    },
+    {
+      "name": "Carneiro, Davide",
+      "affiliation": "INESC TEC: Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência, Porto, Portugal",
+      "orcid": "0000-0002-6650-0388"
+    },
+    {
+      "name": "Alves, Victor",
+      "affiliation": "ALGORITMI Research Centre / LASI, University of Minho, Braga, Portugal",
+      "orcid": "0000-0003-1819-7051"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "AI ethics",
+    "compliance checking",
+    "large language models",
+    "MLOps",
+    "human evaluation",
+    "inter-rater reliability",
+    "observability"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/guilhermefragapalumbo/code-analysis-metrics",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Data and documentation: CC BY 4.0 (LICENSE-DATA). Code in analysis/ and artefacts/: MIT (LICENSE-CODE). Evaluator profile fields were anonymised; see CHANGES-ANONYMISATION.md."
+}

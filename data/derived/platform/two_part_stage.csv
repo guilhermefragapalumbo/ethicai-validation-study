@@ -1,0 +1,41 @@
+Project,Stage,N_Tasks,Applicable_Tasks,Applicability_Rate,Quality_Mean,Mean_incl_0,Mean_Files_incl_0
+Sample1_Crop_Yield_Prediction_A,Data Ingestion,5,3,0.64,1,0.64,0.64
+Sample1_Crop_Yield_Prediction_A,Data Preprocessing,5,3,0.64,3.33,2.04,2.04
+Sample1_Crop_Yield_Prediction_A,Model Training & Tuning,5,4,0.88,2,1.68,1.68
+Sample1_Crop_Yield_Prediction_A,Model Evaluation,5,0,0,,0,0
+Sample1_Movie_Recommendation_System_A,Data Ingestion,5,5,1,1.44,1.44,0.73
+Sample1_Movie_Recommendation_System_A,Data Preprocessing,5,5,0.96,1.59,1.52,0.72
+Sample1_Movie_Recommendation_System_A,Model Training & Tuning,5,5,1,1.92,1.92,0.64
+Sample1_Movie_Recommendation_System_A,Model Evaluation,5,5,0.84,1.2,1,0.33
+Sample1_Pedestrian_Detection_Safety_System_A,Data Ingestion,5,5,0.92,1.96,1.88,0.94
+Sample1_Pedestrian_Detection_Safety_System_A,Data Preprocessing,5,5,0.96,2.6,2.56,1.18
+Sample1_Pedestrian_Detection_Safety_System_A,Model Training & Tuning,5,5,1,2.76,2.76,1.29
+Sample1_Pedestrian_Detection_Safety_System_A,Model Evaluation,5,5,1,3,3,1.36
+Sample1_Predictive_Maintenance_A,Data Ingestion,5,5,0.92,2.32,2.16,1.05
+Sample1_Predictive_Maintenance_A,Data Preprocessing,5,5,1,2.72,2.72,1.53
+Sample1_Predictive_Maintenance_A,Model Training & Tuning,5,5,0.96,3.16,3.12,1.25
+Sample1_Predictive_Maintenance_A,Model Evaluation,5,5,0.92,2,1.92,0.64
+Sample1_Student_Grade_Prediction_A,Data Ingestion,5,4,0.68,1,0.72,0.72
+Sample1_Student_Grade_Prediction_A,Data Preprocessing,5,5,0.92,1.53,1.4,1.4
+Sample1_Student_Grade_Prediction_A,Model Training & Tuning,5,5,0.92,1.87,1.76,1.76
+Sample1_Student_Grade_Prediction_A,Model Evaluation,5,5,0.92,1.8,1.72,1.72
+Sample2_Crop_Yield_Prediction_B,Data Ingestion,5,3,0.72,1.08,0.84,0.84
+Sample2_Crop_Yield_Prediction_B,Data Preprocessing,5,3,0.6,2.43,1.44,1.44
+Sample2_Crop_Yield_Prediction_B,Model Training & Tuning,5,5,0.88,2.08,1.96,1.96
+Sample2_Crop_Yield_Prediction_B,Model Evaluation,5,3,0.56,2.27,1.32,1.32
+Sample2_Movie_Recommendation_System_B,Data Ingestion,5,5,1,2.08,2.08,1.09
+Sample2_Movie_Recommendation_System_B,Data Preprocessing,5,5,1,2.76,2.76,1.53
+Sample2_Movie_Recommendation_System_B,Model Training & Tuning,5,5,0.96,1.84,1.8,0.6
+Sample2_Movie_Recommendation_System_B,Model Evaluation,5,5,0.96,1.32,1.28,0.59
+Sample2_Pedestrian_Detection_Safety_System_B,Data Ingestion,5,5,0.96,2.32,2.28,1.08
+Sample2_Pedestrian_Detection_Safety_System_B,Data Preprocessing,5,5,0.92,2.48,2.4,0.99
+Sample2_Pedestrian_Detection_Safety_System_B,Model Training & Tuning,5,5,1,2.76,2.76,1.41
+Sample2_Pedestrian_Detection_Safety_System_B,Model Evaluation,5,5,1,3.12,3.12,2.05
+Sample2_Predictive_Maintenance_B,Data Ingestion,5,5,0.88,2.13,1.8,0.99
+Sample2_Predictive_Maintenance_B,Data Preprocessing,5,5,1,2.92,2.92,1.67
+Sample2_Predictive_Maintenance_B,Model Training & Tuning,5,5,1,4.88,4.88,1.91
+Sample2_Predictive_Maintenance_B,Model Evaluation,5,5,1,3.68,3.68,1.23
+Sample2_Student_Grade_Prediction_B,Data Ingestion,5,3,0.56,1.67,0.84,0.84
+Sample2_Student_Grade_Prediction_B,Data Preprocessing,5,4,0.88,1.85,1.64,1.64
+Sample2_Student_Grade_Prediction_B,Model Training & Tuning,5,5,1,4.56,4.56,4.56
+Sample2_Student_Grade_Prediction_B,Model Evaluation,5,5,0.92,3.34,3.16,3.16

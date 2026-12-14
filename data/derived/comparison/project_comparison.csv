@@ -1,0 +1,11 @@
+Project,N_Experts,N_Tasks,P1: Agreement,P1: Kappa,P1: Both applicable,P1: Both N/A,P1: Only experts say N/A,P1: Only LLM says N/A,P2: N tasks,P2: Expert quality,P2: LLM quality,P2: Bias (LLM - Expert),P2: MAE,P2: Expert typical MAE,P2: MAE - Expert typical,P2: Spearman,P2: Pearson,P2: LLM within expert range,Secondary: MAE incl 0,Secondary: Bias incl 0,Low_N
+Sample1_Crop_Yield_Prediction_A,9,20,0.8,0.6,10,6,0,4,10,1.68,2.1,0.42,0.68,0.41,0.27,0.82,0.77,0.9,0.73,-0.05,
+Sample1_Movie_Recommendation_System_A,4,20,0.85,0,17,0,3,0,17,1.61,1.63,0.02,0.55,0.67,-0.12,0.6,0.48,0.82,0.56,0.15,Yes
+Sample1_Pedestrian_Detection_Safety_System_A,6,20,0.95,0,19,0,1,0,19,3.33,2.66,-0.66,0.95,1.11,-0.16,0.74,0.76,0.74,0.77,-0.23,
+Sample1_Predictive_Maintenance_A,7,20,0.85,0,17,0,3,0,17,3.07,2.82,-0.25,0.82,0.82,0,0.73,0.76,0.88,0.76,-0.07,
+Sample1_Student_Grade_Prediction_A,17,20,0.9,-0.05,18,0,1,1,18,1.45,1.61,0.16,0.32,0.34,-0.02,0.65,0.93,0.94,0.57,-0.04,
+Sample2_Crop_Yield_Prediction_B,15,20,0.9,0.76,13,5,1,1,13,2.14,2.06,-0.09,0.32,0.65,-0.34,0.88,0.93,1,0.51,-0.21,
+Sample2_Movie_Recommendation_System_B,8,20,0.85,0,17,0,3,0,17,2.22,2.18,-0.05,0.64,0.91,-0.27,0.81,0.75,0.94,0.6,0.14,
+Sample2_Pedestrian_Detection_Safety_System_B,2,20,1,,20,0,0,0,20,2.92,2.67,-0.26,0.7,0.89,-0.19,0.86,0.84,0.6,0.7,-0.24,Yes
+Sample2_Predictive_Maintenance_B,6,20,0.9,0,18,0,2,0,18,4.08,3.67,-0.41,0.87,0.76,0.11,0.56,0.62,0.72,0.97,-0.28,
+Sample2_Student_Grade_Prediction_B,3,20,0.9,0.46,17,1,0,2,17,3.27,3.05,-0.22,0.59,0.88,-0.29,0.69,0.84,0.82,0.87,-0.47,Yes
